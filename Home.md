@@ -1,3 +1,5 @@
 # Wiki Grupo 11
 
-Welcome to the GRUPO11-2025-PROYINF wiki!
+[Objetivos y criterios de éxito](Objetivos-y-criterios-de-éxito)
+[Actores relevantes y Diagrama de contexto](Actores-relevantes-y-Diagrama-de-contexto)
+[Modelo de dominio](Modelo-de-dominio)
