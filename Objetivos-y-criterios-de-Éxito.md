@@ -10,7 +10,7 @@ Los objetivos del proyecto son:
 - Garantizar seguridad y validez legal.
 - Desembolso inmediato a cuenta destino.
 
-# Criterios de éxito
+# Criterios de Éxito
 Los criterios de éxito del proyecto son:
 - Tiempo de aprobación y transferencia del dinero en menos de 5 minutos.
 - Interfaz de simulación atractiva y persuasiva.
