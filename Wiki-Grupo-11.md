@@ -1,4 +1,4 @@
-# Wiki Grupo 11
+# Secciones
 
 [Objetivos y criterios de éxito](Objetivos-y-criterios-de-éxito)
 
