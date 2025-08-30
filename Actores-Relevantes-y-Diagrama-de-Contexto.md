@@ -9,4 +9,5 @@ Los actores son:
 - Marketing
 - Cobranza
 
-# Diagrama
+# Diagrama de Contexto
+<img width="1064" height="1278" alt="image" src="https://github.com/user-attachments/assets/112203b0-b9f9-42fe-b727-eba9fcaa5006" />
