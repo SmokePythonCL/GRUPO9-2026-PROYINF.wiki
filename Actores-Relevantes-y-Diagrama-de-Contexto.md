@@ -5,7 +5,7 @@ Los actores son:
 - Servicios de Terceros
   - Validadores de información
   - Plataformas de pagos
-  - Área Legal
+  - Programa autentificador (interacción con API externa)
 
 # Diagrama de Contexto
-<img width="664" height="878" alt="image" src="https://github.com/user-attachments/assets/112203b0-b9f9-42fe-b727-eba9fcaa5006" />
+[Diagrama contexto.pdf](https://github.com/user-attachments/files/22585910/Diagrama.contexto_250928_202237.pdf)
