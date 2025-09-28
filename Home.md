@@ -7,3 +7,5 @@
 [Actores Relevantes y Diagrama de Contexto](Actores-relevantes-y-Diagrama-de-contexto)
 
 [Modelo de Dominio](Modelo-de-dominio)
+
+[Diagramas de secuencia](Diagramas-de-secuencia)
