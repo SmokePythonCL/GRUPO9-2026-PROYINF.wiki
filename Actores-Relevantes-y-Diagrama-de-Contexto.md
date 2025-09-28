@@ -7,7 +7,6 @@ Los actores son:
   - Plataformas de pagos
   - Área Legal
 - Marketing
-- Cobranza
 
 # Diagrama de Contexto
 <img width="664" height="878" alt="image" src="https://github.com/user-attachments/assets/112203b0-b9f9-42fe-b727-eba9fcaa5006" />
