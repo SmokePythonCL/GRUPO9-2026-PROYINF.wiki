@@ -8,4 +8,4 @@ Los actores son:
   - Programa autentificador (interacción con API externa)
 
 # Diagrama de Contexto
-[Diagrama contexto.pdf](https://github.com/user-attachments/files/22585910/Diagrama.contexto_250928_202237.pdf)
+![Diagrama contexto.pdf](https://github.com/user-attachments/files/22585910/Diagrama.contexto_250928_202237.pdf)
