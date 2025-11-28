@@ -1,4 +1,5 @@
-## Creación de URI principal
+## Clave unica
+### Creación de URI principal
 **Método**: GET\
 **Ruta**: https://accounts.claveunica.gob.cl/openid/authorize/ \
 **Parámetros**: \
