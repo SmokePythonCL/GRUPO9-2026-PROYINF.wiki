@@ -140,7 +140,7 @@ term	number	sí
 }
 
 
-``
+```
 ### POST /api/loans/submit
 
 Envía la solicitud formal de préstamo.
