@@ -1,4 +1,4 @@
-# HU001: Simulacion de prestamo: Funcionalidad completa, se pueden ajustar los valores y se muestra la infromacion relevante
+
 
 | Funcionalidades | HU001 | HU002 | HU003 | HU004 |  HU005 | HU006|
 |-----------------|-------|-------|-------|-------|--------|------|
