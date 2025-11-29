@@ -75,8 +75,26 @@ Campo	Tipo	Obligatorio
 email	string	    si        
 password string	    si	      
 
-### POST /api/auth/register
+```
+{
+  "email": "usuario@example.com",
+  "password": "123456"
+}
 
+```
+
+### POST /api/auth/register
+Registra un nuevo usuario.
+``
+{
+  "nombre": "ejemplo ejemplo",
+  "email": "ejemplo@example.com",
+  "password": "123456",
+  "telefono": "91234567",
+  "rut": "12.345.678-9",
+  "direccion": "Av. holamundo 123"
+}
+``
 
 
 ### GET /api/user
@@ -84,7 +102,16 @@ password string	    si
 Obtiene los datos del urusario autenticado.
 
 
+```
+{
+  "id": 5,
+  "nombre": "ejemplo ejemplo",
+  "email": "ejemplo@example.com",
+  "rut": "12.345.678-9",
+  "telefono": "912345678",
+}
 
+```
 
 ### POST /api/user/documents
 
@@ -103,7 +130,17 @@ Campo	Tipo	Obligatorio
 amount	number	sí
 term	number	sí
 
+```
+{
+  "message": "Documentos subidos",
+  "files": 
+  {
+    "cedula": "...",
+  }
+}
 
+
+``
 ### POST /api/loans/submit
 
 Envía la solicitud formal de préstamo.
