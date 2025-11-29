@@ -14,12 +14,6 @@ Ejemplos de URI compuesta:
 https://accounts.claveunica.gob.cl/openid/authorize/?client_id=Wbgx7HkjoeU6uarez3uYnn41V mGkd600&response_type=code&scope=openid run name&redirect_uri=https%3A%2F%2Fintegrador.cl%2Fcallback&state=abcdefgh
 ```
 
-## Webpay
-
-
-
-
-
 ### Explicación de uso:
 Este endpoint es usado para el comienzo del proceso de autorización de la solicitud (como bien dice la propia ruta), generando una URI que será aquella que, mediante la generación de tokens de acceso, nos dará acceso al endpoint de solicitud de información del ciudadano.
 
@@ -66,3 +60,64 @@ Es el endpoint que más queremos usar pues es mediante el cual consultamos y cre
 ## Diagrama de secuencia de interacción completa con API
 
 <img width="637" height="527" alt="Captura de pantalla 2025-11-07 221441" src="https://github.com/user-attachments/assets/460f6bc6-4e61-4d8a-a128-57a158930c2b" />
+
+
+
+
+
+## Endpoints internos
+
+
+### POST /api/auth/login
+Para iniciar sesion solicita los siguientes campos:
+
+Campo	Tipo	Obligatorio	
+email	string	    si        
+password string	    si	      
+
+### POST /api/auth/register
+
+
+
+### GET /api/user
+
+Obtiene los datos del urusario autenticado.
+
+
+
+
+### POST /api/user/documents
+
+Sube documentos del usuario como carnet:
+
+Request 
+FormData
+Debe enviarse con multipart/form-data
+
+### POST /api/loans/simulate
+
+Simula un prestamo, el request tiene los siguientes campos:
+
+
+Campo	Tipo	Obligatorio
+amount	number	sí
+term	number	sí
+
+
+### POST /api/loans/submit
+
+Envía la solicitud formal de préstamo.
+
+Request
+
+El payload contiene la información del formulario completo.
+
+
+### GET /api/loans/:id/status
+
+Obtiene el estado de una solicitud de prestamo, donde los estados pueden ser:
+
+-revision
+-aprobado
+-rechazado
+-documentos pendientes
