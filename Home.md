@@ -16,7 +16,7 @@
 ## Secciones (2026-1 Ingeniería de Software)
 [Análisis y Evaluación SEMAT](Análisis-y-Evaluación-SEMAT)
 
-[Alphas](Alphas)
+[Alphas Prioritarios](Alphas)
 
 [Estados de requisitos y analisis](Estados-de-requisitos-y-analisis)
 
