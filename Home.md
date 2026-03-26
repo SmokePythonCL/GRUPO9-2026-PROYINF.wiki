@@ -14,7 +14,7 @@
 
 
 ## Secciones (2026-1 Ingeniería de Software)
-[Auto evaluación del Proyecto](Auto-evaluación-del-Proyecto)
+[Auto evaluación del Proyecto](Auto-evaluación-del-Proyecto-(-SEMAT-))
 
 [Alphas Prioritarios](Alphas-Prioritarios)
 
