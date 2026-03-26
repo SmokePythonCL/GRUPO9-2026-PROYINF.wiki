@@ -14,7 +14,6 @@
 
 
 ## Secciones (2026-1 Ingeniería de Software)
-HITO 1:
 [Auto evaluación del Proyecto](Auto-evaluación-del-Proyecto)
 
 [Alphas Prioritarios](Alphas)
