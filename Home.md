@@ -16,7 +16,7 @@
 ## Secciones (2026-1 Ingeniería de Software)
 [Auto evaluación del Proyecto](Auto-evaluación-del-Proyecto)
 
-[Alphas Prioritarios](Alphas)
+[Alphas Prioritarios](Alphas-Prioritarios)
 
 [Estados de requisitos y analisis](Estados-de-requisitos-y-analisis)
 
