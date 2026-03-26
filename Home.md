@@ -12,5 +12,11 @@
 
 [Resultados finales](Resultados-finales)
 
+### SEMAT, Alphas y Estados
+
+[SEMAT](SEMAT)
+
+[Alphas](Alphas)
 
 [Estados de requisitos y analisis](Estados-de-requisitos-y-analisis)
+
