@@ -1,6 +1,6 @@
 # Wiki Grupo 9
 
-## Secciones
+## Secciones (2025-2 Análisis y Diseño de Software)
 
 [Objetivos y Criterios de Éxito](Objetivos-y-criterios-de-éxito)
 
@@ -12,7 +12,8 @@
 
 [Resultados finales](Resultados-finales)
 
-### SEMAT, Alphas y Estados
+
+## Secciones (2026-1 Ingeniería de Software)
 
 [SEMAT](SEMAT)
 
