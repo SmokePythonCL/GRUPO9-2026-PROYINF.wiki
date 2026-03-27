@@ -1,4 +1,6 @@
-Para la auto evaluación del proyecto se utilizó la iniciativa SEMAT, particularmente, el análisis de los estados actuales de los 7 alphas del estándar Essence, que es el núcleo de las practicas y principios del SEMAT.
+Para la auto evaluación del proyecto se utilizó la iniciativa SEMAT, particularmente, el análisis de los estados actuales de los 7 Alphas del estándar Essence, que es el núcleo de las practicas y principios del SEMAT.
+
+En cada imagen se presentan los Alphas, los estados de avance en orden, el estado actual destacado, una definición del Alpha y, bajo esta, el fundamento de la elección del estado escogido como actual asociado al proyecto.
 
 ## Área de interés: Cliente
 
