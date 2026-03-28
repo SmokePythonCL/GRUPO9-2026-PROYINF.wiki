@@ -40,6 +40,7 @@ Estar "Bajo Control" implica que el re-work está acotado y hay velocidad. La pr
 ## Alpha: Sistema de Software
 
 **Estado Actual:** Demostrable
+
 **Prioridad:** Estratégica (Artefacto Técnico)
 
 El sistema ya tiene una arquitectura clara (3 capas con Docker) y es funcional a nivel de frontend. La prioridad es evolucionar hacia el estado "Usable". No basta con que el sistema "funcione" en un entorno controlado; debe ser capaz de satisfacer las necesidades del usuario final de forma estable y documentada.
