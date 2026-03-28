@@ -24,7 +24,7 @@ Nuestro equipo ha superado la fase de formación y ya opera con canales de comun
 **Estado Objetivo:** Concluido
 
 **Prioridad:** Crítica (Metodología Operativa)
-Considerando que hay un re-work acotado, o sea que hay muy pocas cosas por las que volver a desarrollar que se creían terminadas, y hay velocidad para avanzar en el proyecto. La prioridad aquí es la transición hacia el estado "Concluido". Esto es vital para evitar que el proyecto se estanque en la revisión cíclica de pequeños ajustes y asegurar que el esfuerzo mental y físico se traduzca en hitos cerrados.
+Considerando que hay un re-work medio, pero bajo control, o sea que hay muy pocas cosas por las que volver a desarrollar que se creían terminadas, y hay velocidad para avanzar en el proyecto. La prioridad aquí es la transición hacia el estado "Concluido". Esto es vital para evitar que el proyecto se estanque en la revisión cíclica de pequeños ajustes y asegurar que el esfuerzo mental y físico se traduzca en hitos cerrados.
 
 **Adopción de Medidas:**
 
@@ -54,4 +54,4 @@ El sistema ya tiene una arquitectura clara (3 capas con Docker) y es funcional a
 
 * Refinar la interfaz de usuario basándose en los criterios de los evaluadores previos, asegurando que la estructura de funcionamiento sea intuitiva, pero sobre todo funcional.
 
-* Como equipo debemos comenzar a hacer/implementar las funcionalidades según lo solicitado por el cliente.
+* Como equipo debemos comenzar a hacer/implementar las funcionalidades según lo solicitado por el cliente. (Backlog: listado de requerimientos)
