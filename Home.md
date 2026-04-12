@@ -22,3 +22,4 @@
 
 [Cumplimiento de Objetivos](Cumplimiento-de-Objetivos)
 
+[Registros Hito 2](Registros-Hito-2)
