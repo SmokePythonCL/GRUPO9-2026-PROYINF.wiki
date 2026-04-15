@@ -12,3 +12,16 @@
 Escala utilizada
 
 <img width="708" height="857" alt="image" src="https://github.com/user-attachments/assets/b5fd140b-8321-48d1-bb7a-cfe71a8562e0" />
+
+### 14/04/2026
+- De manera definitiva se cierran las historias de usuario a presentar para el hito 2. (Hu7 a Hu11 en issues del repositorio)
+- Se puntua usando ahora con el metodo de Planning Poker desde la página web https://firepoker.app/. Ahora usando una escala secuencial, dando los siguientes resultados.
+
+<img width="1233" height="529" alt="Captura desde 2026-04-14 20-45-23" src="https://github.com/user-attachments/assets/5611ecfd-6102-46af-b686-6057c9497a12" />
+
+
+- Se realiza la presentación asignada al grupo para el día 15/04/2026.
+
+<img width="1828" height="887" alt="image" src="https://github.com/user-attachments/assets/08f70a0a-54ad-4d8a-97f3-e518fd55ef70" />
+
+
