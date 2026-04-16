@@ -24,4 +24,5 @@ Escala utilizada
 
 <img width="1828" height="887" alt="image" src="https://github.com/user-attachments/assets/08f70a0a-54ad-4d8a-97f3-e518fd55ef70" />
 
-
+### 15/04/2026
+- Se realiza la presentación de manera exitosa!
