@@ -1,2 +1,5 @@
 # Modelo
-<img width="1147" height="437" alt="modelo" src="https://github.com/user-attachments/assets/bed1d2fc-c4cb-4bdc-9376-b2094dce1df1" />
+
+* Se cambia el concepto cliente por usuario.
+
+<img width="1221" height="656" alt="image" src="https://github.com/user-attachments/assets/28578e2d-3df2-48ab-9fb1-d2c219133363" />
