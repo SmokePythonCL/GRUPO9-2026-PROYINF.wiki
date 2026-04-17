@@ -14,6 +14,8 @@
 
 
 ## Secciones (2026-1 Ingeniería de Software)
+
+#### Hito 1
 [Auto evaluación del Proyecto](Auto-evaluación-del-Proyecto-(SEMAT))
 
 [Alphas Prioritarios](Alphas-Prioritarios)
@@ -22,4 +24,5 @@
 
 [Cumplimiento de Objetivos](Cumplimiento-de-Objetivos)
 
+#### Hito 2
 [Registros Hito 2](Registros-Hito-2)
