@@ -6,7 +6,7 @@
 
 
 
-# Semestre 2025-2
+# Propuesta Anterior, Semestre 2025-2
 
 # Actores
 Los actores son:
