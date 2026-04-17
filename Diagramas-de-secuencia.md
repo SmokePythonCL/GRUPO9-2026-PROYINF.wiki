@@ -1,4 +1,4 @@
-# Actualizaciones 2026-1
+# Actualización Semestre 2026-1
 <img width="718" height="159" alt="image" src="https://github.com/user-attachments/assets/c08f484c-700a-402d-87b7-568a0701caaf" />
 
 
