@@ -26,3 +26,8 @@ Escala utilizada
 
 ### 15/04/2026
 - Se realiza la presentación de manera exitosa!
+
+### 17/04/2026
+- Se decide finalmente mantener el modelo de dominio, ya que al no contener conceptos o aparatos relacionados al software si no conceptuales, nos ayuda a entender correctamente el funcionamiento de la operación de préstamo de crédito de consumo de punta a punta.
+- En el caso de diagrama de contexto se hacen actualizaciones que pueden verse en su respectiva [pagina](Actores-Relevantes-y-Diagrama-de-Contexto) en la wiki.
+- Para el caso de la actualización de procesos requeridos por el cliente se agregan dos diagramas de secuencias útiles para abordar los nuevos desafíos del semestre (lectura de documentos OCR y un motor de montos óptimos en simulación y para sugerencia)
