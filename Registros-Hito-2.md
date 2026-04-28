@@ -22,7 +22,7 @@ Escala utilizada
 
 - Se realiza la presentación asignada al grupo para el día 15/04/2026.
 
-<img width="1828" height="887" alt="image" src="https://github.com/user-attachments/assets/08f70a0a-54ad-4d8a-97f3-e518fd55ef70" />
+<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/08f70a0a-54ad-4d8a-97f3-e518fd55ef70" />
 
 ### 15/04/2026
 - Se realiza la presentación de manera exitosa!
@@ -33,4 +33,6 @@ Escala utilizada
 - Para el caso de la actualización de procesos requeridos por el cliente se agregan dos diagramas de secuencias útiles para abordar los nuevos desafíos del semestre (lectura de documentos OCR y un motor de montos óptimos en simulación y para sugerencia). [Ver aqui](Diagramas-de-secuencia)
 - Se integra la HU prioritaria correspondiente al hito
 
-<img width="1600" height="817" alt="image" src="https://github.com/user-attachments/assets/0e908a5d-93a8-47ef-8a57-55afb51c5974" />
+<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/0e908a5d-93a8-47ef-8a57-55afb51c5974" />
+
+Tablero: [Tablero](https://tablero-digital.dcc.uchile.cl/invite/board/141/11bc539c353a3e18)
