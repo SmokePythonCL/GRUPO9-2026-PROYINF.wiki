@@ -6,7 +6,7 @@
 
 - Se actualiza `index.js` para un formateo de las apis a REST.
 
-- Se identifican de manera mas clara 
+- Se identifican de manera mas clara los endpoints.
 
 - Se hace espera de la rubrica del hito 3 para mejor guía del desarrollo de pruebas.
 
