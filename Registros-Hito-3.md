@@ -76,3 +76,18 @@ Desarrollador: Kran Olivares.
 
     - Integración a main mediante Pull Request (PR).
 
+### 09/05/2026
+
+- Se implementa la HU010: Seguimiento de solicitud en el commit [0a8d172](https://github.com/SmokePythonCL/GRUPO9-2026-PROYINF/commit/0a8d1727aab96003c7ed3f50c443b4e8bf0dcc52) con un tiempo de desarrollo aproximado de 4 hrs.
+
+- Realiza el merge de dos tests:
+
+    - Prueba 2: Creación y Autorización; Desarrolladora: Martina Madrid.
+    
+    <img width="580" height="294" alt="test-loan-completo" src="https://github.com/user-attachments/assets/6623e478-3f47-454b-83a8-f88d50da7327" />
+
+    - Prueba 4: Detalle de Préstamo; Desarrollador: Vicente Jiménez.
+    
+    <img width="430" height="370" alt="test_loan_detail_result" src="https://github.com/user-attachments/assets/3e5e9b37-c2a5-45ca-a99b-1e44a81b8606" />
+
+
