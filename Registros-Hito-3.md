@@ -82,11 +82,11 @@ Desarrollador: Kran Olivares.
 
 - Realiza el merge de dos tests:
 
-    - Prueba 2: Creación y Autorización; Desarrolladora: Martina Madrid.
+    - Prueba 2: Creación y Autorización; Desarrolladora: Martina Madrid. Tiempo Empleado de implementación:  5 Horas aprox.
     
     <img width="580" height="294" alt="test-loan-completo" src="https://github.com/user-attachments/assets/6623e478-3f47-454b-83a8-f88d50da7327" />
 
-    - Prueba 4: Detalle de Préstamo; Desarrollador: Vicente Jiménez.
+    - Prueba 4: Detalle de Préstamo; Desarrollador: Vicente Jiménez. Tiempo Empleado de implementación: 9hrs aproximadamente repartida en dos dias
     
     <img width="430" height="370" alt="test_loan_detail_result" src="https://github.com/user-attachments/assets/3e5e9b37-c2a5-45ca-a99b-1e44a81b8606" />
 
@@ -95,5 +95,18 @@ Desarrollador: Kran Olivares.
 
 - Se completa el merge de pruebas unitarias.
 - Se generan pullrequests exitosos. Solo una rama presenta problemas por desconocimiento de la funcionalidad, se logra solucionar agregando los archivos necesarios a la rama principal.
+
+- Hoy tambien, se realiza el merge de dos tests:
+    
+    - Prueba 1:  Correctitud en cálculo de monto y total (HU001); Desarrollador: Matias Romo. Tiempo Empleado de implementación:  8 Horas aprox
+
+<img width="1507" height="933" alt="image" src="https://github.com/user-attachments/assets/1edb305c-421c-48ba-8878-ac08c5dcbf66" />
+
+    - Prueba 3: Historial de préstamos (HU007). Desarrollador: Alejandro Ortiz. Tiempo Empleado de Implementación: 7 Hrs aproximado.
+
+
+<img width="1068" height="142" alt="image" src="https://github.com/user-attachments/assets/9f8f9d91-1d56-4279-9d76-969aab258ce4" />
+
+
 - Se realizan los ultimos checkeos
 - El trabajo se encuentra listo para presentar
