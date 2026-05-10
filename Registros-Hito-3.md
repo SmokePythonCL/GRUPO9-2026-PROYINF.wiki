@@ -91,3 +91,9 @@ Desarrollador: Kran Olivares.
     <img width="430" height="370" alt="test_loan_detail_result" src="https://github.com/user-attachments/assets/3e5e9b37-c2a5-45ca-a99b-1e44a81b8606" />
 
 
+### 10/05/2026
+
+- Se completa el merge de pruebas unitarias.
+- Se generan pullrequests exitosos. Solo una rama presenta problemas por desconocimiento de la funcionalidad, se logra solucionar agregando los archivos necesarios a la rama principal.
+- Se realizan los ultimos checkeos
+- El trabajo se encuentra listo para presentar
