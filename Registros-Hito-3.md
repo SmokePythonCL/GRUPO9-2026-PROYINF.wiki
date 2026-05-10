@@ -100,10 +100,9 @@ Desarrollador: Kran Olivares.
     
     - Prueba 1:  Correctitud en cálculo de monto y total (HU001); Desarrollador: Matias Romo. Tiempo Empleado de implementación:  8 Horas aprox
 
-<img width="1507" height="933" alt="image" src="https://github.com/user-attachments/assets/1edb305c-421c-48ba-8878-ac08c5dcbf66" />
+<img width="1507" height="933" alt="image" src="https://github.com/user-attachments/assets/1edb305c-421c-48ba-8878-ac08c5dcbf66" /> 
 
-    - Prueba 3: Historial de préstamos (HU007). Desarrollador: Alejandro Ortiz. Tiempo Empleado de Implementación: 7 Hrs aproximado.
-
+   - Prueba 3: Historial de préstamos (HU007); Desarrollador: Alejandro Ortiz. Tiempo Empleado de Implementación: 7 Hrs aproximado.`
 
 <img width="1068" height="142" alt="image" src="https://github.com/user-attachments/assets/9f8f9d91-1d56-4279-9d76-969aab258ce4" />
 
