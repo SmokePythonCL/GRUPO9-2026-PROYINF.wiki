@@ -29,3 +29,11 @@
 
 #### Hito 3
 [Registros Hito 3](Registros-Hito-3)
+
+#### Hito 4
+
+[Evaluación de Arquitectura](Evaluación-de-Arquitectura)
+
+[Iteración de HUs](Iteración-de-HUs)
+
+[Registro de Trabajo](Resgistros-Hito-4)
