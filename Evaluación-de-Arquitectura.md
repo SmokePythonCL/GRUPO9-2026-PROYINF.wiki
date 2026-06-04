@@ -2,7 +2,12 @@
 
 ## 1. Descripcion General de la Arquitectura
 
-La arquitectura de nuestro sistema sigue un patrón de tres capas: (1) Frontend en Next.js/React con Tailwind CSS, (2) Backend monolítico en Express.js con gestión de rutas centralizadas, y (3) Base de datos PostgreSQL containerizada. La comunicación es mediante API REST con autenticación JWT. Todo se orquesta con Docker Compose. 
+La arquitectura de nuestro sistema sigue un patrón de tres capas:
+(1) Frontend en Next.js/React con Tailwind CSS, 
+
+(2) Backend monolítico en Express.js con gestión de rutas centralizadas, y 
+
+(3) Base de datos PostgreSQL containerizada. La comunicación es mediante API REST con autenticación JWT. Todo se orquesta con Docker Compose. 
 
 Flujo principal: Usuario interactúa en frontend -> Solicitud HTTP -> Procesamiento en Express -> Consulta a BD -> Respuesta JSON.
 
