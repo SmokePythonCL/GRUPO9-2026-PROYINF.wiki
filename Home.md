@@ -36,4 +36,4 @@
 
 [Iteración de HUs](Iteración-de-HUs)
 
-[Registro de Trabajo](Resgistros-Hito-4)
+[Resgistros Hito 4](Resgistros-Hito-4)
