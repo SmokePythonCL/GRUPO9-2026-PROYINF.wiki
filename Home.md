@@ -32,6 +32,8 @@
 
 #### Hito 4
 
+[Incorporación de Feedback](Incorporación-de-Feedback)
+
 [Evaluación de Arquitectura](Evaluación-de-Arquitectura)
 
 [Iteración de HUs](Iteración-de-HUs)
