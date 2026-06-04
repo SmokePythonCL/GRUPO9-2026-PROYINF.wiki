@@ -1,38 +1,62 @@
-### 10/04/2026
-- Se estructuran tareas por realizar 
-- Se pone especial atención a los nuevos requerimientos, objetivos y desafíos del cliente.
+# Planificación y Diseño Arquitectónico - Hito 3
 
-### 11/04/2026
-- Se definen Historias de usuario tentativas y se utiliza escala de medición para story points, sin Planning Poker .
-- Se redefinen las tareas por realizar y se notan detalles de las instrucciones dadas por el enunciado.
-- Siguiente reunión se espera utilizar Planning Poker 
+Este documento presenta la planificación del proyecto, el marco metodológico de estimación, las decisiones de arquitectura del software y los diagramas clave para abordar los desafíos del **Hito 3**.
 
-<img width="759" height="238" alt="image" src="https://github.com/user-attachments/assets/0ddda009-45da-4ed4-9d17-dc2d1589dd21" />
+---
 
-Escala utilizada
+## 🛠️ 1. Planificación y Estimación de Historias de Usuario
 
-<img width="708" height="857" alt="image" src="https://github.com/user-attachments/assets/b5fd140b-8321-48d1-bb7a-cfe71a8562e0" />
+Para la gestión del backlog y la estimación de esfuerzo de las historias de usuario (HU7 a HU11 en los *issues* del repositorio), se implementó un proceso estructurado de estimación.
 
-### 14/04/2026
-- De manera definitiva se cierran las historias de usuario a presentar para el hito 2. (Hu7 a Hu11 en issues del repositorio)
-- Se puntua usando ahora con el metodo de Planning Poker desde la página web https://firepoker.app/. Ahora usando una escala secuencial, dando los siguientes resultados.
+### 🃏 Metodología: Planning Poker
+Las historias de usuario definitivas se estimaron de manera colaborativa utilizando la plataforma [Firepoker.app](https://firepoker.app/), aplicando una escala secuencial para determinar los *Story Points*.
 
-<img width="1233" height="529" alt="Captura desde 2026-04-14 20-45-23" src="https://github.com/user-attachments/assets/5611ecfd-6102-46af-b686-6057c9497a12" />
+> [!NOTE]
+> **Resultados de la Estimación en Firepoker:**
+> ![Resultados Planning Poker](https://github.com/user-attachments/assets/5611ecfd-6102-46af-b686-6057c9497a12)
 
+### 📏 Escalas de Medición Utilizadas
+Se definieron dos herramientas clave para estandarizar la asignación de puntos basados en complejidad y esfuerzo:
 
-- Se realiza la presentación asignada al grupo para el día 15/04/2026.
+| Escala de Story Points | Escala de Complejidad y Esfuerzo |
+| :---: | :---: |
+| ![Escala de Story Points](https://github.com/user-attachments/assets/0ddda009-45da-4ed4-9d17-dc2d1589dd21) | ![Detalle Escala](https://github.com/user-attachments/assets/b5fd140b-8321-48d1-bb7a-cfe71a8562e0) |
 
-<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/08f70a0a-54ad-4d8a-97f3-e518fd55ef70" />
+---
 
-### 15/04/2026
-- Se realiza la presentación de manera exitosa!
+## 📐 2. Modelo de Dominio y Contexto
 
-### 17/04/2026
-- Se decide finalmente mantener el modelo de dominio, ya que al no contener conceptos o aparatos relacionados al software si no conceptuales, nos ayuda a entender correctamente el funcionamiento de la operación de préstamo de crédito de consumo de punta a punta.
-- En el caso de diagrama de contexto se hacen actualizaciones que pueden verse en su respectiva [pagina](Actores-Relevantes-y-Diagrama-de-Contexto) en la wiki.
-- Para el caso de la actualización de procesos requeridos por el cliente se agregan dos diagramas de secuencias útiles para abordar los nuevos desafíos del semestre (lectura de documentos OCR y un motor de montos óptimos en simulación y para sugerencia). [Ver aqui](Diagramas-de-secuencia)
-- Se integra la HU prioritaria correspondiente al hito
+### 🏛️ Justificación del Modelo de Dominio
+Se determinó mantener el **Modelo de Dominio** conceptual sin alterarlo para la implementación de software. Dado que este modelo representa las reglas y conceptos de negocio puros (la operación de préstamo de crédito de consumo de punta a punta) y no componentes tecnológicos, actúa como una base fundamental de entendimiento común para el equipo y el cliente.
 
-<img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/0e908a5d-93a8-47ef-8a57-55afb51c5974" />
+### 🗺️ Diagrama de Contexto
+El diagrama de contexto se actualizó para reflejar la relación del sistema con los actores relevantes.
+* 🔗 **Ver detalles actualizados:** [Actores Relevantes y Diagrama de Contexto](Actores-Relevantes-y-Diagrama-de-Contexto)
 
-Tablero: [Tablero](https://tablero-digital.dcc.uchile.cl/invite/board/141/11bc539c353a3e18)
+---
+
+## ⚙️ 3. Diagramas de Secuencia y Procesos Requeridos
+
+Con el fin de abordar los requerimientos complejos del semestre, se diseñaron diagramas de secuencia específicos para dos flujos clave:
+
+1. **Lectura de Documentos OCR:** Flujo de captura y procesamiento automático de datos desde documentos cargados por el usuario.
+2. **Motor de Montos Óptimos:** Simulación y sugerencias personalizadas de montos óptimos de crédito.
+
+* 🔗 **Ver diagramas e integraciones:** [Diagramas de Secuencia](Diagramas-de-secuencia)
+
+---
+
+## 📋 4. Seguimiento del Proyecto y Estado de Avance
+
+Para asegurar la integración de las historias de usuario prioritarias del hito, se realiza el seguimiento a través del tablero digital del proyecto.
+
+* 🌐 **Tablero de Trabajo:** [Tablero Digital DCC](https://tablero-digital.dcc.uchile.cl/invite/board/141/11bc539c353a3e18)
+
+![Estado de Integración](https://github.com/user-attachments/assets/0e908a5d-93a8-47ef-8a57-55afb51c5974)
+
+---
+
+### 🎨 Material Adicional
+* **Presentación del Proyecto:**
+  
+  ![Diapositiva de Presentación](https://github.com/user-attachments/assets/08f70a0a-54ad-4d8a-97f3-e518fd55ef70)
