@@ -1,12 +1,12 @@
-# Planificación y Diseño Arquitectónico - Hito 3
+# Planificación y Diseño Arquitectónico - Hito 2
 
-Este documento presenta la planificación del proyecto, el marco metodológico de estimación, las decisiones de arquitectura del software y los diagramas clave para abordar los desafíos del **Hito 3**.
+Este documento presenta la planificación del proyecto, el marco metodológico de estimación, las decisiones de arquitectura del software y los diagramas clave definidos para abordar los desafíos del **Hito 2**.
 
 ---
 
 ## 🛠️ 1. Planificación y Estimación de Historias de Usuario
 
-Para la gestión del backlog y la estimación de esfuerzo de las historias de usuario (HU7 a HU11 en los *issues* del repositorio), se implementó un proceso estructurado de estimación.
+Para la gestión del backlog y la estimación de esfuerzo de las historias de usuario (HU7 a HU11 en los *issues* del repositorio) correspondientes al Hito 2, se implementó un proceso estructurado de estimación.
 
 ### 🃏 Metodología: Planning Poker
 Las historias de usuario definitivas se estimaron de manera colaborativa utilizando la plataforma [Firepoker.app](https://firepoker.app/), aplicando una escala secuencial para determinar los *Story Points*.
@@ -27,7 +27,7 @@ Se definieron dos herramientas clave para estandarizar la asignación de puntos 
 ## 📐 2. Modelo de Dominio y Contexto
 
 ### 🏛️ Justificación del Modelo de Dominio
-Se determinó mantener el **Modelo de Dominio** conceptual sin alterarlo para la implementación de software. Dado que este modelo representa las reglas y conceptos de negocio puros (la operación de préstamo de crédito de consumo de punta a punta) y no componentes tecnológicos, actúa como una base fundamental de entendimiento común para el equipo y el cliente.
+Se decidió mantener el **Modelo de Dominio** conceptual sin alterarlo para la implementación de software. Dado que este modelo representa las reglas y conceptos de negocio puros (la operación de préstamo de crédito de consumo de punta a punta) y no componentes tecnológicos, actúa como una base fundamental de entendimiento común para el equipo y el cliente.
 
 ### 🗺️ Diagrama de Contexto
 El diagrama de contexto se actualizó para reflejar la relación del sistema con los actores relevantes.
