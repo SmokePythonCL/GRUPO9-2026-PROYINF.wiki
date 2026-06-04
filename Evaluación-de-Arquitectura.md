@@ -3,6 +3,7 @@
 ## 1. Descripcion General de la Arquitectura
 
 La arquitectura de nuestro sistema sigue un patrón de tres capas:
+
 (1) Frontend en Next.js/React con Tailwind CSS, 
 
 (2) Backend monolítico en Express.js con gestión de rutas centralizadas, y 
