@@ -10,7 +10,7 @@
 
 [Diagramas de secuencia](Diagramas-de-secuencia)
 
-[Resultados finales](Resultados-finales)
+[Resultados finales](Resultados-finales-‐-Análisis-y-Diseño-de-Software)
 
 
 ## Secciones (2026-1 Ingeniería de Software)
