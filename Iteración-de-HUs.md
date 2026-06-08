@@ -32,7 +32,11 @@ se nombrarán los beneficios obtenidos.
 
 ## Performance - Latency
 
-Dado que seguimos en fase de pruebas y no tenemos claridad cuando será desplegado el proyecto, hemos decidido mantener el estado actual y enfocarnos en desarrollar las funcionalidades principales que nos solicitó el cliente y después procedes con la optimización como está indicado. De igual manera, nos basaremos en esto para seguir desarrollando de forma más optimizada aunque de momento no haremos cambios a lo que tenemos.
+Dado que seguimos en fase de pruebas y no tenemos claridad cuando será desplegado el proyecto, hemos decidido mantener el estado actual y enfocarnos en desarrollar las funcionalidades principales que nos solicitó el cliente y después procederemos con la optimización como está indicado. De igual manera, nos basaremos en esto para seguir desarrollando de forma más optimizada aunque de momento no haremos cambios a lo que tenemos e implementaremos este cambio que no es de gran calibre pero ayudará mucho al rendimiento:
+
+> Ejecutar scripts SQL para crear índices en las columnas de mayor consulta (rut, email, user_rut).
+
+Este será desarrollado en la rama [Performance-Latency](https://github.com/SmokePythonCL/GRUPO9-2026-PROYINF/tree/Performance-Latency) donde haremos lo cambios y una vez pase de manera correcta la fase de pruebas haremos el Pull Request. El commit base será el [c9c53c8](https://github.com/SmokePythonCL/GRUPO9-2026-PROYINF/commit/c9c53c8734524ab0e4bc0fa51fdce979a537731d).
 
 ## Deployability
 
