@@ -29,3 +29,65 @@ se nombrarán los beneficios obtenidos.
 
 * **Responsable** : Alejandro
 * **Tiempo empleado** : ~5 horas
+
+## Performance - Latency
+
+Dado que seguimos en fase de pruebas y no tenemos claridad cuando será desplegado el proyecto, hemos decidido mantener el estado actual y enfocarnos en desarrollar las funcionalidades principales que nos solicitó el cliente y después procedes con la optimización como está indicado. De igual manera, nos basaremos en esto para seguir desarrollando de forma más optimizada aunque de momento no haremos cambios a lo que tenemos.
+
+## Deployability
+
+Es importante que los datos de los clientes no se pierdan por cada actualización e implementación nueva que realicemos, por lo cual tenemos que implementar los siguientes cambios:
+
+```text
+// 1. Backend: Usar Knex.js para migraciones versionadas
+exports.up = (knex) => {
+  return knex.schema.createTable('users', table => {
+    table.text('rut').primary();
+    table.text('email').notNullable().unique();
+    table.timestamps(true, true);
+  });
+};
+
+exports.down = (knex) => { return knex.schema.dropTable('users'); };
+
+# 2. Pipeline: .github/workflows/deploy.yml
+name: Deploy
+on: [push]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v2
+      - name: Run tests
+        run: npm test
+      - name: Build and Push Docker image
+        run: |
+          docker build -t myapp:${{ github.sha }} .
+          docker push myapp:${{ github.sha }}
+```
+
+Realizar este cambio nos permitirá mantener los datos del cliente y no perder nada de información por cambios que hagamos que necesiten un re-despliegue del sistema. Para mantener una versión base utilizaremos la rama [Deployability-Correction](https://github.com/SmokePythonCL/GRUPO9-2026-PROYINF/tree/Deployability-Correction) donde haremos lo cambios necesarios, el commit base será el [c9c53c8](https://github.com/SmokePythonCL/GRUPO9-2026-PROYINF/commit/c9c53c8734524ab0e4bc0fa51fdce979a537731d).
+
+**Beneficios**
+* Se mantendrán los datos de los clientes.
+* Actualizaciones no destructivas.
+* Despliegue no destructivo.
+
+## Security
+
+Es importante realizar estas mejoras para que los datos que recibimos no se vean comprometidos de ninguna manera, porque estamos trabajando con clientes que confían en nosotros. 
+
+**Cambios necesarios para mejorar**: Validar que JWT_SECRET tenga suficiente entropía, ocultar la carpeta de uploads detrás de un endpoint autenticado (o usar AWS S3), e implementar un limitador de peticiones (express-rate-limit) en el endpoint de login. Estos cambios serán implementados en la rama [Security](https://github.com/SmokePythonCL/GRUPO9-2026-PROYINF/tree/Security) donde haremos las mejoras y el commit base será el [c9c53c8](https://github.com/SmokePythonCL/GRUPO9-2026-PROYINF/commit/c9c53c8734524ab0e4bc0fa51fdce979a537731d).
+
+**Beneficios**
+* Mayor confianza.
+* Mayor credibilidad de la plataforma.
+* Mayor seguridad.
+
+## HU001: Simulación de préstamo
+
+Basado en los tests realizados a la API determinamos que esta HU debe ser modificada para mejorar su funcionamiento, este resultado lo obtuvimos a partir del siguiente test: 
+
+> En el "test_manejo_amounts_invalidos" hubo una prueba fallida a la hora de intentar un amount negativo, pues se esperaba que la aplicación arrojara un error dado que no es posible calcular cuotas a partir de montos negativos, pero en su lugar los calculó de igual manera, lo cual es un comportamiento que se debe corregir.
+
+Para solucionar este problema hemos creado la rama [correción-hu001-simulacion-de-prestamo](https://github.com/SmokePythonCL/GRUPO9-2026-PROYINF/tree/correci%C3%B3n-hu001-simulacion-de-prestamo) en donde realizaremos la corrección del problema para que el sistema se comporte como esperamos. Para poder comparar la versión base de la rama será el commit [c9c53c8](https://github.com/SmokePythonCL/GRUPO9-2026-PROYINF/commit/c9c53c8734524ab0e4bc0fa51fdce979a537731d) el cual después compararemos con los cambios realizados. 
