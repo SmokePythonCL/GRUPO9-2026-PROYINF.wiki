@@ -37,5 +37,3 @@
 [Evaluación de Arquitectura](Evaluación-de-Arquitectura)
 
 [Iteración de HUs](Iteración-de-HUs)
-
-[Resgistros Hito 4](Resgistros-Hito-4)
