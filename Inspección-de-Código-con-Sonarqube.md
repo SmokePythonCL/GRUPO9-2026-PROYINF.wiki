@@ -3,8 +3,7 @@
 Los objetivos de esta inspección serán: Detectar defectos, vulnerabilidades y malas prácticas de forma temprana.
 
 El plan será el siguiente:
-<img width="1039" height="434" alt="image" src="https://github.com/user-attachments/assets/3977b134-27e9-42f5-b564-038bc058006a" />
-
+<img width="669" height="200" alt="image" src="https://github.com/user-attachments/assets/8316ccf7-a75a-4cf9-8ac1-4b668514d77d" />
 
 Puntos de pauta:
 
