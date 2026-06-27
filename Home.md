@@ -46,6 +46,6 @@ Registro complementario a la hecha a traves de Issues y HU:
 
 [Mejoramiento de HU](Mejoramiento-de-HU)
 
-[Pruebas de Carga con Apache JMeter](Pruebas de Carga con Apache JMeter)
+[Pruebas de Carga con Apache JMeter](Pruebas-de-Carga-con-Apache-JMeter)
 
 [Volver a estimar HU](Volver-a-estimar-HU)
