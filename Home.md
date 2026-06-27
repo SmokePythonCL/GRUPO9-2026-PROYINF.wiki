@@ -40,7 +40,7 @@
 
 #### Hito 5
 
-Las siguientes paginas contienen explicaciones teóricas de las tareas realizadas seguido de un registro de estas, el cual es complementario a los registros que se encuentran como comentarios en los Issues (HU's) del proyecto:
+Las siguientes paginas otorgarán un contexto de las tareas realizadas, a modo de registro complementario al versionamiento y comentarios en Issues objetivos del hito:
 
 
 **Análisis estático de software:**
@@ -56,5 +56,5 @@ Las siguientes paginas contienen explicaciones teóricas de las tareas realizada
 
 [Pruebas de Carga con Apache JMeter](Pruebas-de-Carga-con-Apache-JMeter)
 
-
+**Re-Estimación de Historias de Usuario**
 [Volver a estimar HU](Volver-a-estimar-HU)
