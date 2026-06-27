@@ -37,3 +37,15 @@
 [Evaluación de Arquitectura](Evaluación-de-Arquitectura)
 
 [Iteración de HUs](Iteración-de-HUs)
+
+#### Hito 5
+
+Registro complementario a la hecha a traves de Issues y HU:
+
+[Inspección de Código con Sonarqube](Inspección-de-Código-con-Sonarqube)
+
+[Mejoramiento de HU](Mejoramiento-de-HU)
+
+[Pruebas de Carga con Apache JMeter](Pruebas de Carga con Apache JMeter)
+
+[Volver a estimar HU](Volver-a-estimar-HU)
