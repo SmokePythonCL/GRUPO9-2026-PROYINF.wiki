@@ -40,12 +40,22 @@
 
 #### Hito 5
 
-Registro complementario a la hecha a traves de Issues y HU:
+Las siguientes paginas contienen explicaciones teóricas de las tareas realizadas seguido de un registro de estas, el cual es complementario a los registros que se encuentran como comentarios en los Issues (HU's) del proyecto:
+
+
+**Análisis estático de software:**
 
 [Inspección de Código con Sonarqube](Inspección-de-Código-con-Sonarqube)
 
+**Registro de Análisis estático de software:**
+
 [Mejoramiento de HU](Mejoramiento-de-HU)
 
+---
+
+**Pruebas de carga y rendimiento**
+
 [Pruebas de Carga con Apache JMeter](Pruebas-de-Carga-con-Apache-JMeter)
+
 
 [Volver a estimar HU](Volver-a-estimar-HU)
