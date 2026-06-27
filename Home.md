@@ -47,7 +47,7 @@ Las siguientes paginas otorgarán un contexto de las tareas realizadas, a modo d
 
 [Inspección de Código con Sonarqube](Inspección-de-Código-con-Sonarqube)
 
-**Registro de Análisis estático de software:**
+**Revisar de que trata esto y como se conecta realmente con el analisis previo**
 
 [Mejoramiento de HU](Mejoramiento-de-HU)
 
