@@ -13,3 +13,10 @@ Puntos de Pauta
 * Corrección de los 2 quality Issues del código seleccionado e identificados en la inspección, e incorporación a la plataforma 12%
 
 * Resultados de re-inspección del código resultante, versionados en carpeta inspections 8%
+
+---
+
+
+**Correción de quality issues**
+
+**Resultados de re-inspección**
