@@ -5,6 +5,7 @@ Los objetivos de esta inspección serán: Detectar defectos, vulnerabilidades y 
 El plan será el siguiente:
 <img width="669" height="200" alt="image" src="https://github.com/user-attachments/assets/8316ccf7-a75a-4cf9-8ac1-4b668514d77d" />
 
+
 Puntos de pauta:
 
 * Ejecución de inspección con Sonarqube, Ejecucuión correcta de una inspección de software para una sección relevante del producto, 10%
