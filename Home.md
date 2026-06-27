@@ -51,7 +51,6 @@ Las siguientes paginas contienen explicaciones teóricas de las tareas realizada
 
 [Mejoramiento de HU](Mejoramiento-de-HU)
 
----
 
 **Pruebas de carga y rendimiento**
 
