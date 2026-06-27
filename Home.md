@@ -40,7 +40,7 @@
 
 #### Hito 5
 
-Las siguientes paginas otorgarán un contexto de las tareas realizadas, a modo de registro complementario al versionamiento y comentarios en Issues objetivos del hito:
+Las siguientes paginas otorgarán un contexto de las tareas realizadas, a modo de contextualización, registro complementario al versionamiento y comentarios en Issues objetivos del hito:
 
 
 **Análisis estático de software:**
