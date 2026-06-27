@@ -2,8 +2,17 @@
 
 Los objetivos de esta inspección serán: Detectar defectos, vulnerabilidades y malas prácticas de forma temprana.
 
-El plan será el siguiente (Directa relación con los primeros 5 puntos de la pauta):
+El plan será el siguiente:
 <img width="1039" height="434" alt="image" src="https://github.com/user-attachments/assets/3977b134-27e9-42f5-b564-038bc058006a" />
+
+
+Puntos de pauta:
+
+* Ejecución de inspección con Sonarqube, Ejecucuión correcta de una inspección de software para una sección relevante del producto, 10%
+
+* Documentación y versionamiento de resultados de inspección, Documentación de resultados a través de screenshots de 2 quality issues, con su descripción y severidad, versionados en carpeta "inspections/", 8%
+
+* Recomendaciones para la mejora de código, Recomendaciones hechas por la aplicación y cómo serán abordadas, 8%
 
 Para esto utilizamos SonarCloud en nuestro repositorio **público**. La cual es una versión en la nube de la herramienta SonaQube y que también cuenta con un plan gratuito para repositorios en estado público.
 
