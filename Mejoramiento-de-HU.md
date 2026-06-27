@@ -1,11 +1,14 @@
+Ya realizada la inspección inicial, se procede a corregir codigo fuente con qulity issues. 
 
-# Documentación
+Para este apartado cubrimos los pasos 4 y 5 del plan definido anteriormente:
+<img width="672" height="130" alt="image" src="https://github.com/user-attachments/assets/7128a717-cd3b-4e7c-b17e-8de50fd1548f" />
 
-* Mostrar ejecución correcta de una inspección de software para una sección relevante del producto 10%
 
-* Resutados de inspecció (aqui hay que poner screenshots de 2 quality issues... Documentación de resultados a través de screenshots de 2 quality issues, con su descripción y severidad, versionados en carpeta "inspections/".) 8%
 
-* Mostrar las recomendaciones hechas por la aplicación y cómo serán abordadas 8%
+
+
+
+Puntos de Pauta
 
 * Corrección de los 2 quality Issues del código seleccionado e identificados en la inspección, e incorporación a la plataforma 12%
 
