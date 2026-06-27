@@ -1,6 +1,6 @@
 Ya realizada la inspección inicial, se procede a corregir codigo fuente con qulity issues. 
 
-Para este apartado cubrimos los pasos 4 y 5 del plan definido anteriormente:
+Para este apartado, continuamos con los ultimos pasos de un correcto análisis estático de software:
 <img width="672" height="130" alt="image" src="https://github.com/user-attachments/assets/7128a717-cd3b-4e7c-b17e-8de50fd1548f" />
 
 
