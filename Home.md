@@ -42,11 +42,13 @@
 
 [Incorporación de Feedback](Incorporación-de-Feedback-Hito-5)
 
-Las siguientes paginas otorgarán un contexto de las tareas realizadas, a modo de contextualización y registro complementario al versionamiento y comentarios en Issues objetivos del hito:
+Las siguientes paginas otorgarán un contexto de las tareas realizadas, a modo de contextualización y registro complementario al versionamiento y comentarios en Issues objetivos del hito.
 
 Puntos de pauta:
 
 * Se registra todo el trabajo realizado, Hay evidencia de registro, en terminos de trabajo realizado y tiempo empleado. 10%
+
+---
 
 **Análisis estático de software:**
 
