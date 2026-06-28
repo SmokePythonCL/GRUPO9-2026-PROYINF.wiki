@@ -66,3 +66,8 @@ Puntos de pauta:
 **Re-Estimación de Historias de Usuario**
 
 [Volver a estimar HU](Volver-a-estimar-HU)
+
+
+Responsable de estructura de documentación: Vicente
+
+Tiempo empleado: 4 horas
