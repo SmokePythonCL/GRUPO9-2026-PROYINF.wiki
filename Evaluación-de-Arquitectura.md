@@ -16,21 +16,36 @@ Flujo principal: Usuario interactúa en frontend -> Solicitud HTTP -> Procesamie
 
 ## 2. Concerns y Analisis de Diseno
 
-### Concern #1: Modifiability - Reduccion del Acoplamiento
+### Concern #1: Agilidad en la Evolución del Negocio (Modifiability)
 
-**¿Qué es?** La arquitectura actual presenta un alto acoplamiento entre capas y componentes. Todo el código backend está centralizado en un único archivo (`index.js`) que mezcla rutas HTTP, lógica de autenticación, validaciones, operaciones de base de datos y reglas de negocio. El frontend tiene componentes que llaman directamente a la API sin una capa de abstracción consistente.
+**¿Qué es?** Actualmente, nuestro ciclo de entrega de nuevas funcionalidades de negocio está limitado por la estructura interna del backend. Al tener toda la lógica centralizada en un único archivo (index.js), cualquier requerimiento nuevo de los stakeholders se vuelve una operación de alto riesgo, ya que un cambio simple puede afectar servicios críticos del sistema.
 
-**¿Por qué es importante?** Según el estudio ATAM de 15 años (Bellomo et al., 2015), Modifiability es el atributo de calidad más importante con 26% de ocurrencia. En específico, "reducir acoplamiento" es la preocupación principal (32%). En nuestro contexto, cambios en reglas de negocio impactan múltiples capas simultáneamente.
+**¿Por qué es importante?** Para los stakeholders, la capacidad de responder rápidamente a las demandas del mercado es un factor competitivo clave. El alto grado de interdependencia en nuestro código actual aumenta significativamente el Time-to-Market (tiempo de salida al mercado), lo que impide que podamos lanzar nuevas promociones de préstamos o ajustes financieros con la frecuencia que el negocio exige.
 
-**¿Cómo impacta decisiones arquitectónicas?**
-- Determina si se puede agregar nuevas funcionalidades sin modificar código existente (Principio Open/Closed).
-- Define la capacidad de reuso de componentes.
-- Afecta el costo de mantenimiento a largo plazo.
-- Influye en cómo se organizan las responsabilidades entre frontend y backend.
+**¿Cómo impacta esto al negocio?**
 
-| Fortalezas | Debilidades |
+- Costos de desarrollo: Cada nueva mejora requiere una inversión excesiva en pruebas de regresión, debido al alto riesgo de introducir errores involuntarios.
+
+- Capacidad de respuesta: La dificultad para modificar el sistema actual limita nuestra agilidad para adaptarnos a cambios regulatorios o nuevas oportunidades de negocio.
+
+- Riesgo de escalabilidad: El mantenimiento de un sistema altamente acoplado aumenta los costos operativos a medida que el proyecto crece.
+
+
+
+
+| Fortalezas (Perspectiva de Negocio) | Debilidades (Perspectiva de Negocio)|
 | :--- | :--- |
-| - Separación física Frontend/Backend.<br>- API REST como interfaz desacoplada.<br>- Middleware de autenticación centralizado.<br>- Funciones auxiliares facilitan cambios. | - 14+ endpoints en un solo `index.js`.<br>- Lógica de negocio y queries inline en handlers.<br>- Sin capa de servicios definida.<br>- Validaciones distribuidas y sin DTOs. |
+|- Existe una separación física clara entre Frontend y Backend, permitiendo despliegues independientes.<br>- El uso de API REST facilita la integración con futuras plataformas o aplicaciones móviles. | - El tiempo de implementación de nuevas funcionalidades supera las estimaciones iniciales debido a la deuda técnica.<br> - El riesgo de detener la operación del negocio ante cambios menores es alto, generando una sensación de fragilidad en el sistema.
+
+
+**Propuesta de mejora para el negocio:**
+
+Implementar una Arquitectura en Capas que permita aislar la lógica de negocio de los detalles técnicos. Esto nos permitirá:
+
+- Acelerar el ciclo de desarrollo al trabajar sobre componentes independientes (ej. el módulo de préstamos no dependerá del módulo de usuarios).
+
+- Reducir el costo de mantenimiento a largo plazo, facilitando que el equipo pueda escalar en paralelo sin bloqueos.
+
 
 **Cambios necesarios para mejorar:**
 Estructurar el backend en capas para aislar responsabilidades.
@@ -44,21 +59,33 @@ Estructurar el backend en capas para aislar responsabilidades.
 
 ---
 
-### Concern #2: Performance - Latency (Mantener tiempos de respuesta bajo carga)
+### Concern #2: Optimización de la Experiencia de Usuario y Retención (Performance)
 
-**¿Qué es?** El sistema actual no posee optimizaciones para garantizar bajos tiempos de latencia bajo carga concurrente. Las consultas a base de datos no tienen índices, no hay estrategia de caching, el frontend carga datos sin compresión y no hay limitación de payload.
+**¿Qué es?** Actualmente, nuestro sistema no cuenta con optimizaciones de carga para manejar múltiples usuarios simultáneos, lo que genera tiempos de respuesta elevados durante las operaciones críticas, como el simulador de cuotas y la búsqueda de solicitudes.
 
-**¿Por qué es importante?** Según ATAM Study 2, Performance es una de las mayores preocupaciones (16%). En un sistema de préstamos, el simulador de cuotas y búsquedas de solicitudes son consultas frecuentes que afectan directamente la experiencia del usuario.
+**¿Por qué es importante?** La velocidad del sistema es un diferenciador directo de la satisfacción del usuario. Según la evidencia, existe una correlación directa entre tiempos de espera prolongados y la tasa de abandono de los usuarios antes de completar una solicitud. Para nuestro negocio, cada segundo de latencia extra se traduce en una pérdida potencial de clientes que prefieren abandonar el proceso ante la falta de fluidez.
 
-**¿Cómo impacta decisiones arquitectónicas?**
-- Define qué datos deben cachearse y por cuánto tiempo.
-- Afecta la estructura de índices en la base de datos.
-- Determina si se necesita una capa de caché distribuido (Redis).
-- Influye en la estrategia de paginación y lazy loading en frontend.
+**¿Cómo impacta esto al negocio?**
 
-| Fortalezas | Debilidades |
-| :--- | :--- |
-| - Next.js optimiza compilación (code splitting).<br>- Express es ligero y eficiente para APIs.<br>- PostgreSQL maneja queries complejas. | - Sin índices en BD (queries lentas).<br>- Sin compresión de respuestas JSON.<br>- Sin caching (simulador recalcula siempre).<br>- Sin paginación y sin lazy loading. |
+- Retención de usuarios: Una interfaz rápida es fundamental para mantener al usuario dentro del flujo de préstamo hasta la conversión.
+
+- Eficiencia operativa: Consultas lentas aumentan el consumo de recursos de nuestros servidores, lo que incrementa los costos operativos innecesariamente.
+
+- Percepción de marca: La lentitud del sistema transmite una imagen de falta de profesionalismo y desconfianza, algo crítico en el manejo de productos financieros.
+
+
+|Fortalezas (Perspectiva de Negocio) | Debilidades (Perspectiva de Negocio)|
+|:--- | :---|
+|- Tecnologías modernas (Next.js/Express) que tienen un alto potencial de optimización y respuesta rápida. | - La falta de optimización actual (caché, índices) genera una experiencia inconsistente que motiva el abandono del usuario.|
+
+**Propuesta de mejora para el negocio:**
+
+Implementar optimizaciones de rendimiento enfocadas en reducir drásticamente la latencia percibida por el usuario:
+
+- Reducción de tiempos de espera: Mediante técnicas de caching y optimización de base de datos, garantizando que el simulador responda instantáneamente.
+
+- Optimización de recursos: Implementar compresión de respuestas para que la aplicación funcione de manera ágil incluso en conexiones a Internet limitadas.
+
 
 **Cambios necesarios para mejorar:**
 
@@ -86,21 +113,33 @@ Estructurar el backend en capas para aislar responsabilidades.
 
 ---
 
-### Concern #3: Deployability - Reducir complejidad de despliegue y ciclo de testing
+### Concern #3: Continuidad Operativa y Gestión de Riesgos (Deployability)
 
-**¿Qué es?** Aunque el sistema usa Docker, la estrategia de despliegue es frágil. El esquema de BD se crea dinámicamente con `DROP TABLE` (destructivo), no hay versionado de migraciones, no existe CI/CD, y los cambios pueden ser incompatibles con versiones anteriores.
+**¿Qué es?** Actualmente, nuestro proceso de actualizaciones de software es frágil y conlleva un riesgo elevado de interrupción del servicio o pérdida de datos. La metodología de despliegue actual no garantiza la integridad de la información ni ofrece mecanismos automáticos de recuperación ante fallos.
 
-**¿Por qué es importante?** Deployability es un concern emergente en proyectos de TI (10% de ocurrencia). Un sistema frágil en despliegue genera deuda técnica, riesgo de downtime y un largo ciclo de testeo.
+**¿Por qué es importante?** La interrupción del servicio, por breve que sea, genera costos operativos directos y afecta la confianza del cliente. Para el negocio, es inaceptable que una actualización programada resulte en la pérdida de datos financieros o en periodos de inactividad (downtime) que impidan a los usuarios realizar sus trámites.
 
-**¿Cómo impacta decisiones arquitectónicas?**
-- Define si el despliegue es manual o automatizado.
-- Afecta la posibilidad de rollback seguro ante fallos.
-- Determina cómo se manejan cambios de esquema sin perder datos.
-- Influye en la compatibilidad entre versiones de API y BD.
+**¿Cómo impacta esto al negocio?**
 
-| Fortalezas | Debilidades |
-| :--- | :--- |
-| - Docker containeriza la aplicación.<br>- docker-compose orquesta localmente.<br>- Servicios independientes. | - Migraciones destructivas (`DROP TABLE`).<br>- Sin versionado de esquema.<br>- Seed destructivo y no reproducible.<br>- Sin pipeline de CI/CD automatizado. |
+- Mitigación de Riesgos: La falta de mecanismos de rollback (regreso a versiones anteriores) nos deja vulnerables ante despliegues fallidos.
+
+- Eficiencia en el Ciclo de Vida: La dependencia de procesos de despliegue manuales o poco fiables aumenta el costo por cada nueva funcionalidad lanzada.
+
+- Seguridad de la Información: La ausencia de migraciones controladas de base de datos pone en riesgo la persistencia de los registros financieros de nuestros usuarios.
+
+|Fortalezas (Perspectiva de Negocio) | Debilidades (Perspectiva de Negocio)|
+|:--- | :---|
+|- El uso de Docker estandariza el entorno de ejecución, reduciendo problemas de "funciona en mi máquina". | - El proceso actual de actualización es destructivo, lo que impide asegurar la continuidad del negocio y la integridad de los datos.|
+
+**Propuesta de mejora para el negocio:**
+
+Establecer un ciclo de Despliegue Continuo (CI/CD) y migración de datos controlada para garantizar:
+
+- Disponibilidad 24/7: Asegurar que las actualizaciones del sistema no interrumpan la experiencia de usuario.
+
+- Integridad de Datos: Garantizar que los cambios en la estructura de base de datos sean reversibles y seguros, eliminando el riesgo de pérdida de información histórica.
+
+- Calidad Garantizada: Automatizar las pruebas para asegurar que cada nueva funcionalidad cumpla con los estándares exigidos antes de llegar a producción.
 
 **Cambios necesarios para mejorar:**
 
@@ -147,21 +186,23 @@ Validar que `JWT_SECRET` tenga suficiente entropía, ocultar la carpeta de uploa
 
 ## 3. Trade-offs y Riesgos Arquitectonicos
 
-| Atributo | Trade-off (Beneficio vs. Costo) | Riesgo Asociado | Mitigacion |
-| :--- | :--- | :--- | :--- |
-| **Modifiability** | Refactorizar a capas exige tiempo y trabajo inicial, pero reduce el costo de cambios futuros y facilita pruebas. | Refactorización masiva puede introducir regresiones y retrasos en entrega si no se hace incrementalmente. | Hacer refactor incremental (strangler pattern), añadir pruebas unitarias y usar feature flags. |
-| **Performance** | Añadir caching, índices y compresión mejora la latencia, pero añade complejidad operacional y riesgo de datos desactualizados. | Caché mal invalidado o índices pobres pueden producir resultados inconsistentes o queries lentas bajo carga. | Usar TTLs, invalidación explícita, instrumentar métricas y probar carga en índices críticos. |
-| **Deployability** | Implementar migraciones y CI/CD aumenta el esfuerzo inicial, pero reduce riesgo en despliegues y permite rollbacks. | Las migraciones destructivas actuales (`DROP TABLE`) pueden causar pérdida de datos si se ejecutan en producción. | Reemplazar `DROP TABLE` por migraciones versionadas, hacer backups automáticos y probar en staging. |
-| **Security** | Centralizar secretos y restringir accesos añade complejidad a la infraestructura (configuración de variables, manejo de tokens), pero es vital para evitar brechas legales. | Mantener los secretos expuestos arriesga robo masivo de datos. Al aplicar protecciones como rate-limiting, se corre el riesgo de bloquear usuarios legítimos por error (falsos positivos). | Inyectar variables desde el pipeline CI/CD, configurar umbrales de rate-limit tolerantes al inicio y servir archivos sensibles solo a través de rutas privadas o AWS S3. |
+|Atributo | Trade-off (Beneficio vs. Costo) | Riesgo Asociado | Mitigación|
+|:--- | :--- | :--- | :---|
+|Modifiability | Invertir tiempo en refactorización inicial reduce drásticamente el costo y tiempo de futuros lanzamientos de producto. | La refactorización podría causar interrupciones temporales en el desarrollo de nuevas funciones si no se gestiona de forma incremental. | Realizar refactorización incremental (patrón strangler), implementando pruebas unitarias para asegurar estabilidad.
+Performance | Mejorar tiempos de respuesta aumenta la retención y conversión de usuarios, aunque requiere un esfuerzo adicional de mantenimiento en el caché. | Un caché mal configurado podría mostrar datos obsoletos al usuario, afectando la confiabilidad financiera de los resultados. | Implementar tiempos de vida (TTL) claros y métricas de monitoreo para asegurar que la información presentada esté siempre actualizada.
+Deployability | Automatizar despliegues (CI/CD) garantiza estabilidad y disponibilidad 24/7, a costa de una mayor complejidad de configuración inicial. | Cualquier error en el proceso de automatización podría detener el servicio si no cuenta con pruebas adecuadas en un entorno de staging. | Sustituir migraciones destructivas por procesos versionados y automatizar pruebas en el pipeline antes de cualquier despliegue.
+Security | Implementar medidas de seguridad robustas protege la reputación de la empresa y asegura el cumplimiento legal, a costa de una configuración técnica más rigurosa. | Medidas de seguridad mal ajustadas (ej. rate-limiting estricto) podrían degradar la experiencia de usuarios legítimos. | Configurar umbrales de seguridad progresivos y realizar auditorías de acceso, asegurando el balance entre protección y usabilidad.|
 
-## 4. Conclusion y Recomendaciones Priorizadas
+## 4. Conclusión y Recomendaciones Priorizadas
 
-La arquitectura actual cumple con los requisitos funcionales iniciales, logrando una correcta separación física entre el Frontend y el Backend. Sin embargo, la acumulación de deuda técnica en la capa del servidor (alto acoplamiento en `index.js`) y la ausencia de prácticas de despliegue seguro representan un riesgo significativo para la escalabilidad, el rendimiento bajo carga y el mantenimiento a largo plazo.
+La arquitectura actual ha cumplido exitosamente con los objetivos iniciales de lanzamiento rápido (Time-to-Market), logrando una separación funcional adecuada entre el Frontend y el Backend. Sin embargo, para soportar el crecimiento comercial de forma segura, es imperativo abordar la deuda técnica acumulada. El alto acoplamiento en la lógica del servidor y la falta de procesos de despliegue automatizados representan hoy un riesgo inaceptable para la continuidad operativa, la retención de clientes y la agilidad para lanzar nuevos productos financieros.
 
-El diseño actual priorizó la velocidad de desarrollo inicial (Time-to-Market), pero requiere una evolución inmediata para soportar operaciones continuas y seguras.
+El diseño actual priorizó la velocidad inicial, pero requiere una evolución inmediata para garantizar operaciones continuas, seguras y competitivas en el mercado.
 
-Para mitigar los riesgos más críticos detectados en esta evaluación ATAM sin detener el ciclo de desarrollo, se proponen las siguientes **3 acciones de ejecución inmediata**:
+Para mitigar los riesgos de negocio más críticos detectados en esta evaluación ATAM, sin detener la entrega de valor al cliente, se proponen las siguientes 3 acciones estratégicas de ejecución inmediata:
 
-1. **Migraciones y Backups (Deployability - Riesgo Critico):** Reemplazar inmediatamente las funciones destructivas (`DROP TABLE`) por un sistema de migraciones versionadas (ej. Knex.js). Configurar respaldos automatizados de PostgreSQL para garantizar la recuperación ante desastres.
-2. **Indices Criticos (Performance - Quick Win):** Ejecutar scripts SQL para crear índices en las columnas de mayor consulta (`rut`, `email`, `user_rut`). Es un cambio de muy bajo esfuerzo que previene la degradación drástica de latencia al crecer los datos.
-3. **Refactorizacion Incremental (Modifiability - Deuda Tecnica):** No reescribir todo a la vez. Iniciar la separación de `index.js` aislando únicamente el dominio más complejo (préstamos) hacia un nuevo archivo `LoanService.js`. Esto establecerá el patrón de Arquitectura en Capas para que el equipo lo replique en futuras tareas.
+- **Continuidad de Negocio y Protección de Datos (Deployability - Riesgo Crítico):** Reemplazar inmediatamente las operaciones destructivas de base de datos (DROP TABLE) por un sistema de migraciones versionadas (ej. Knex.js) y configurar respaldos automatizados. Esto elimina el riesgo de perder información financiera de los usuarios durante las actualizaciones y sienta las bases para despliegues sin interrupción de servicio (Zero Downtime).
+
+- **Optimización de Conversión y UX (Performance - Quick Win):** Ejecutar scripts SQL para crear índices en las columnas de mayor consulta (rut, email, user_rut). Es una intervención de muy bajo costo técnico que reduce instantáneamente la latencia percibida por el cliente, previniendo el abandono de la plataforma durante procesos críticos como la simulación de préstamos.
+
+- **Agilidad para Nuevos Productos (Modifiability - Desbloqueo Estratégico):** Evitar una reescritura masiva del sistema. En su lugar, iniciar una refactorización incremental aislando únicamente el dominio comercial más complejo (préstamos) hacia un nuevo componente (LoanService.js). Esto reducirá drásticamente el riesgo de fallos y acelerará el Time-to-Market para futuras funcionalidades solicitadas por los stakeholders, estableciendo un patrón replicable para el resto del equipo.
