@@ -19,7 +19,7 @@ Puntos de pauta:
 
 ### **Plan de pruebas**
 
-Responsable: [Nombre del integrante]
+Responsable: Alejrandro, Martina, Matias
 
 Tiempo empleado: ~X horas
 
