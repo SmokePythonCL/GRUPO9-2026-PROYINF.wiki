@@ -10,12 +10,12 @@ Puntos de pauta:
 
 ### **Refinamiento de Estimaciones**
 
-Responsable: [Nombre del integrante]
+Responsable: Alejandro, Martina, Matias, Kran, Vicente
 
 Tiempo empleado: ~X horas
 
 ### **Justificación**
 
-Responsable: [Nombre del integrante]
+Responsable:  Alejandro, Martina, Matias, Kran, Vicente
 
 Tiempo empleado: ~X horas
