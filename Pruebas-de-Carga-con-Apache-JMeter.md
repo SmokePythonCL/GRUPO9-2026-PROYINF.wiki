@@ -17,8 +17,21 @@ Puntos de pauta:
 
 ---
 
-**Plan de pruebas**
+### **Plan de pruebas**
 
-**Presentación de Response Time**
+Responsable: [Nombre del integrante]
 
-**Resultados**
+Tiempo empleado: ~X horas
+
+
+### **Presentación de Response Time**
+
+Responsable: [Nombre del integrante]
+
+Tiempo empleado: ~X horas
+
+### **Resultados**
+
+Responsable: [Nombre del integrante]
+
+Tiempo empleado: ~X horas
