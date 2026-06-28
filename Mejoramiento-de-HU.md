@@ -23,7 +23,7 @@ Responsable: [Nombre del integrante]
 
 Tiempo empleado: ~X horas
 
-## **Resultados de re-inspección*
+### **Resultados de re-inspección*
 
 Responsable: [Nombre del integrante]
 
