@@ -16,11 +16,8 @@ Las historias de usuario definitivas se estimaron de manera colaborativa utiliza
 > ![Resultados Planning Poker](https://github.com/user-attachments/assets/5611ecfd-6102-46af-b686-6057c9497a12)
 
 ### 📏 Escalas de Medición Utilizadas
-Se definieron dos herramientas clave para estandarizar la asignación de puntos basados en complejidad y esfuerzo:
 
-| Escala de Story Points | Escala de Complejidad y Esfuerzo |
-| :---: | :---: |
-| ![Escala de Story Points](https://github.com/user-attachments/assets/0ddda009-45da-4ed4-9d17-dc2d1589dd21) | ![Detalle Escala](https://github.com/user-attachments/assets/b5fd140b-8321-48d1-bb7a-cfe71a8562e0) |
+Se utilizó una escala secuencial del 1 a 10.
 
 ---
 
