@@ -1,4 +1,4 @@
-Finalmente, como otra tarea más de madurez del sistema, realizamos un refinamiento de Estimaciones de las Hu's propuestas este semestre.
+Finalmente, como otra tarea más de madurez del sistema, realizamos un refinamiento de Estimaciones de las Hu's, que no se implementaron, propuestas este semestre.
 
 Puntos de pauta:
 
