@@ -8,7 +8,14 @@ Puntos de pauta:
 
 ---
 
-**Refinamiento de Estimaciones**
+### **Refinamiento de Estimaciones**
 
+Responsable: [Nombre del integrante]
 
-**Justificación**
+Tiempo empleado: ~X horas
+
+### **Justificación**
+
+Responsable: [Nombre del integrante]
+
+Tiempo empleado: ~X horas
