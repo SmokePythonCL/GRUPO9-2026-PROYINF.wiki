@@ -1,7 +1,5 @@
 Finalmente, como otra tarea más de madurez del sistema, realizamos un refinamiento de Estimaciones de las Hu's, que no se implementaron, propuestas este semestre.
 
-Pagina utilizada: https://firepoker.app/#/
-
 Puntos de pauta:
 
 * Re-Estimación de HUs, Re-define escala de story point y la usa para re-establecer estimación. 10%
@@ -12,12 +10,16 @@ Puntos de pauta:
 
 ### **Refinamiento de Estimaciones**
 
-Responsable: Alejandro, Martina, Matias, Kran, Vicente
+Pagina utilizada: https://firepoker.app/#/
 
-Tiempo empleado: ~X horas
+
+
+**Responsable:** Alejandro, Martina, Matias, Kran, Vicente
+
+**Tiempo empleado:** ~X horas
 
 ### **Justificación**
 
-Responsable:  Alejandro, Martina, Matias, Kran, Vicente
+**Responsable:**  Alejandro, Martina, Matias, Kran, Vicente
 
-Tiempo empleado: ~X horas
+**Tiempo empleado:** ~X horas
