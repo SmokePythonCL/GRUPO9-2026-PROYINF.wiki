@@ -1,6 +1,6 @@
 Finalmente, como otra tarea más de madurez del sistema, realizamos un refinamiento de Estimaciones de las Hu's, que no se implementaron, propuestas este semestre.
 
-Pagina utilizada:
+Pagina utilizada: https://firepoker.app/#/
 
 Puntos de pauta:
 
