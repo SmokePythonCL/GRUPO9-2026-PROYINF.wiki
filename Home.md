@@ -68,6 +68,7 @@ Puntos de pauta:
 [Volver a estimar HU](Volver-a-estimar-HU)
 
 
+---
 **Responsable de estructura de documentación hito 5:** Vicente
 
 **Tiempo empleado:** 4 horas
