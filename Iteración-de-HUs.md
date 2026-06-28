@@ -28,6 +28,7 @@ se nombrarán los beneficios obtenidos.
 
 
 **Responsable** : Alejandro
+
 **Tiempo empleado** : ~5 horas
 
 ## Performance - Latency
@@ -40,8 +41,9 @@ Este será desarrollado en la rama [Performance-Latency](https://github.com/Smok
 
 **Responsable:** Por asignar
 
-**Tiempo empleado:** X horas
+**Esfuerzo estimado:** Por estimar.
 
+**Justificación de postergación:** Se ha priorizado la ejecución de las tareas de inspección de calidad (SonarQube) y pruebas de carga (JMeter) por ser los objetivos centrales y mandatorios de este Hito 5
 
 ## Deployability
 
@@ -84,7 +86,10 @@ Realizar este cambio nos permitirá mantener los datos del cliente y no perder n
 
 **Responsable:** Por asignar
 
-**Tiempo empleado:** X horas
+**Esfuerzo estimado:** Por estimar.
+
+**Justificación de postergación:** Se ha priorizado la ejecución de las tareas de inspección de calidad (SonarQube) y pruebas de carga (JMeter) por ser los objetivos centrales y mandatorios de este Hito 5
+
 
 ## Security
 
@@ -99,7 +104,9 @@ Es importante realizar estas mejoras para que los datos que recibimos no se vean
 
 **Responsable:** Por asignar
 
-**Tiempo empleado:** X horas
+**Esfuerzo estimado:** Por estimar.
+
+**Justificación de postergación:** Se ha priorizado la ejecución de las tareas de inspección de calidad (SonarQube) y pruebas de carga (JMeter) por ser los objetivos centrales y mandatorios de este Hito 5
 
 ## HU001: Simulación de préstamo
 
@@ -113,4 +120,7 @@ Para solucionar este problema hemos creado la rama [correción-hu001-simulacion-
 
 **Responsable:** Por asignar
 
-**Tiempo empleado:** X horas
+**Esfuerzo estimado:** Por estimar.
+
+**Justificación de postergación:** Se ha priorizado la ejecución de las tareas de inspección de calidad (SonarQube) y pruebas de carga (JMeter) por ser los objetivos centrales y mandatorios de este Hito 5
+
