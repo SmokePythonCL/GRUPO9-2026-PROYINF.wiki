@@ -1,5 +1,7 @@
 Finalmente, como otra tarea más de madurez del sistema, realizamos un refinamiento de Estimaciones de las Hu's, que no se implementaron, propuestas este semestre.
 
+Pagina utiizada:
+
 Puntos de pauta:
 
 * Re-Estimación de HUs, Re-define escala de story point y la usa para re-establecer estimación. 10%
