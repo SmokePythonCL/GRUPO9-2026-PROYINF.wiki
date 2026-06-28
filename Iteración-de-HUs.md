@@ -27,8 +27,8 @@ se nombrarán los beneficios obtenidos.
 * Mayor facilidad para realizar pruebas unitarias e integración de nuevos desarrolladores al proyecto.
 
 
-* **Responsable** : Alejandro
-* **Tiempo empleado** : ~5 horas
+**Responsable** : Alejandro
+**Tiempo empleado** : ~5 horas
 
 ## Performance - Latency
 
