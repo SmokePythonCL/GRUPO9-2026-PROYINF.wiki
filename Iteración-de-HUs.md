@@ -39,11 +39,11 @@ Priorizamos el desarrollo de funcionalidades de negocio críticas; no obstante, 
 
 Este será desarrollado en la rama [Performance-Latency](https://github.com/SmokePythonCL/GRUPO9-2026-PROYINF/tree/Performance-Latency) donde haremos lo cambios y una vez pase de manera correcta la fase de pruebas haremos el Pull Request. El commit base será el [c9c53c8](https://github.com/SmokePythonCL/GRUPO9-2026-PROYINF/commit/c9c53c8734524ab0e4bc0fa51fdce979a537731d).
 
-**Responsable:** Por asignar
+**Responsable:** Por asignar.
 
 **Esfuerzo estimado:** Por estimar.
 
-**Justificación de postergación:** Se ha priorizado la ejecución de las tareas de inspección de calidad (SonarQube) y pruebas de carga (JMeter) por ser los objetivos centrales y mandatorios de este Hito 5
+**Justificación de postergación:** Se ha priorizado la ejecución de las tareas de inspección de calidad (SonarQube) y pruebas de carga (JMeter) por ser los objetivos centrales y mandatorios del Hito 5.
 
 ## Deployability
 
@@ -84,11 +84,11 @@ Realizar este cambio nos permitirá mantener los datos del cliente y no perder n
 * Actualizaciones no destructivas.
 * Despliegue no destructivo.
 
-**Responsable:** Por asignar
+**Responsable:** Por asignar.
 
 **Esfuerzo estimado:** Por estimar.
 
-**Justificación de postergación:** Se ha priorizado la ejecución de las tareas de inspección de calidad (SonarQube) y pruebas de carga (JMeter) por ser los objetivos centrales y mandatorios de este Hito 5
+**Justificación de postergación:** Se ha priorizado la ejecución de las tareas de inspección de calidad (SonarQube) y pruebas de carga (JMeter) por ser los objetivos centrales y mandatorios del Hito 5.
 
 
 ## Security
@@ -102,11 +102,11 @@ Es importante realizar estas mejoras para que los datos que recibimos no se vean
 * Protección de la integridad de los datos financieros de los clientes y,
 * Fortalecimiento de la confianza en la plataforma.
 
-**Responsable:** Por asignar
+**Responsable:** Por asignar.
 
 **Esfuerzo estimado:** Por estimar.
 
-**Justificación de postergación:** Se ha priorizado la ejecución de las tareas de inspección de calidad (SonarQube) y pruebas de carga (JMeter) por ser los objetivos centrales y mandatorios de este Hito 5
+**Justificación de postergación:** Se ha priorizado la ejecución de las tareas de inspección de calidad (SonarQube) y pruebas de carga (JMeter) por ser los objetivos centrales y mandatorios del Hito 5.
 
 ## HU001: Simulación de préstamo
 
@@ -118,9 +118,9 @@ Lo cual es un comportamiento inconsistente que compromete la fiabilidad financie
 
 Para solucionar este problema hemos creado la rama [correción-hu001-simulacion-de-prestamo](https://github.com/SmokePythonCL/GRUPO9-2026-PROYINF/tree/correci%C3%B3n-hu001-simulacion-de-prestamo) en donde realizaremos la corrección del problema para que el sistema se comporte como esperamos. Para poder comparar la versión base de la rama será el commit [c9c53c8](https://github.com/SmokePythonCL/GRUPO9-2026-PROYINF/commit/c9c53c8734524ab0e4bc0fa51fdce979a537731d) el cual después compararemos con los cambios realizados.
 
-**Responsable:** Por asignar
+**Responsable:** Por asignar.
 
 **Esfuerzo estimado:** Por estimar.
 
-**Justificación de postergación:** Se ha priorizado la ejecución de las tareas de inspección de calidad (SonarQube) y pruebas de carga (JMeter) por ser los objetivos centrales y mandatorios de este Hito 5
+**Justificación de postergación:** Se ha priorizado la ejecución de las tareas de inspección de calidad (SonarQube) y pruebas de carga (JMeter) por ser los objetivos centrales y mandatorios del Hito 5.
 
