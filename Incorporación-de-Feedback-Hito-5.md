@@ -16,3 +16,8 @@ En esta sección documentamos cómo abordamos las observaciones recibidas en la 
     - **Trazabilidad Técnica:** Siguiendo los requerimientos del Hito 5, se mantiene un versionamiento constante de las tareas de análisis de calidad estático dentro de la carpeta /inspections.  
     - **Vinculación con Issues:** Todo el trabajo de refactorización y corrección de quality issues está vinculado a sus respectivas Historias de Usuario (Issues) mediante comentarios que detallan el esfuerzo y el progreso realizado.  
     - **Nota aclaratoria:** Es importante notar que durante el Hito 4 nuestra labor fue de evaluación y diagnóstico arquitectónico, lo que explica la ausencia de cambios directos en el código base. Para este Hito 5, hemos formalizado nuestro flujo de trabajo de implementación y mejora continua, documentando debidamente cada avance.  
+
+---
+**Responsable:** Vicente
+
+**Tiempo empleado:** 1 hora
