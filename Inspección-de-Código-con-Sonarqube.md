@@ -22,10 +22,28 @@ Para esto utilizamos SonarCloud en nuestro repositorio **público**. La cual es 
 ---
 
 
-**Ejecución de la inspección**
+### **Ejecución de la inspección**
 
-**Evidencia de inspección**
+Responsable: [Nombre del integrante]
 
-**Plan de mejora**
+Tiempo empleado: ~X horas
 
-**Versionamiento de inspección inicial**
+### **Evidencia de inspección**
+
+Responsable: [Nombre del integrante]
+
+Tiempo empleado: ~X horas
+
+
+
+### **Plan de mejora**
+
+Responsable: [Nombre del integrante]
+
+Tiempo empleado: ~X horas
+
+### **Versionamiento de inspección inicial**
+
+Responsable: [Nombre del integrante]
+
+Tiempo empleado: ~X horas
