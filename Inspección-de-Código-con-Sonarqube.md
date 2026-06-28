@@ -32,7 +32,7 @@ Tiempo empleado: 1 minuto
 
 ### **Evidencia de inspección**
 
-Responsable: [Nombre del integrante]
+Responsable: Kran
 
 Tiempo empleado: ~X horas
 
