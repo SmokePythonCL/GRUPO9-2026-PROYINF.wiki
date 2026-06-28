@@ -24,9 +24,9 @@ Para esto utilizamos SonarCloud en nuestro repositorio **público**. La cual es 
 
 ### **Ejecución de la inspección**
 
-Responsable: [Nombre del integrante]
+Responsable: Kran
 
-Tiempo empleado: ~X horas
+Tiempo empleado: 
 
 ### **Evidencia de inspección**
 
