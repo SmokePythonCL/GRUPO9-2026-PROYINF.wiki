@@ -35,9 +35,7 @@ Se configuró el proyecto en SonarCloud para realizar el análisis estático aut
 
 ### **Evidencia de inspección**
 
-Ejecución de inspección
-
-Se identificaron diversos code smells y vulnerabilidades. Como evidencia, adjuntamos capturas de pantalla de los dos quality issues seleccionados para corrección:
+Se identificaron diversos _code smells_ y _vulnerabilidades_. Como evidencia, adjuntamos capturas de pantalla de los dos _quality issues_ seleccionados para corrección:
 
 1. Refactorización de funciones anidadas: 
 
@@ -47,13 +45,13 @@ Se identificaron diversos code smells y vulnerabilidades. Como evidencia, adjunt
 
 Se definió el siguiente plan basado en la severidad reportada:
 
-- Refactorizar beneficios/page.js para reducir la profundidad de anidamiento.
+- Refactorizar `beneficios/page.js` para reducir la profundidad de anidamiento.
 
-- Asociar etiquetas label con sus respectivos input en ajustes/page.jsx para mejorar accesibilidad y fiabilidad.
+- Asociar etiquetas `label` con sus respectivos `input` en `ajustes/page.jsx` para mejorar accesibilidad y fiabilidad.
 
 **Versionamiento de inspección inicial**
 
-Evidencias almacenadas en el repositorio bajo el commit
+Evidencias almacenadas en el repositorio bajo el commit [312c6c0](https://github.com/SmokePythonCL/GRUPO9-2026-PROYINF/commit/312c6c0f623b1b15ec1bcf470bb4b4d2fb58ad6f)
 
 **Responsable:** Kran y Vicente
 
@@ -66,13 +64,13 @@ Tras el análisis estático, la plataforma destaca áreas clave para fortalecer 
 
 **Hallazgos y Acciones Propuestas:**
 
-- **Accesibilidad y Fiabilidad:** Se detectó la necesidad recurrente de asociar etiquetas ´label con sus respectivos controles ´input en los formularios. Esto no solo mejora la accesibilidad, sino que asegura que la interfaz cumpla con los estándares web necesarios para una fiabilidad de datos robusta.
+- **Accesibilidad y Fiabilidad:** Se detectó la necesidad recurrente de asociar etiquetas `label` con sus respectivos controles `input` en los formularios. Esto no solo mejora la accesibilidad, sino que asegura que la interfaz cumpla con los estándares web necesarios para una fiabilidad de datos robusta.
 
 - **Mantenibilidad de Código:** SonarCloud sugiere optimizar la estructura de las funciones (evitando el anidamiento excesivo) y utilizar formas modernas de referencia a variables globales.
 
-    - Acción específica: Preferir el uso de ´globalThis.window´ sobre ´window´ para asegurar una referencia más segura y consistente en diferentes entornos.
+    - Acción específica: Preferir el uso de `globalThis.window` sobre `window` para asegurar una referencia más segura y consistente en diferentes entornos.
 
-- **Gestión de Deuda Técnica:** La corrección de estos Code Smells es vital para reducir la carga cognitiva al leer el código, facilitando futuras modificaciones sin el riesgo de introducir bugs accidentales.
+- **Gestión de Deuda Técnica:** La corrección de estos _Code Smells_ es vital para reducir la carga cognitiva al leer el código, facilitando futuras modificaciones sin el riesgo de introducir _bugs_ accidentales.
 
 
 **Responsable:** Kran
