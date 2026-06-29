@@ -10,6 +10,7 @@ Puntos de pauta:
 
 ### **Refinamiento de Estimaciones**
 
+Se utiliza para este hito una escala fibonacci, a diferencia del hito 2 que se utilizó una escala secuencial
 Pagina utilizada: https://firepoker.app/#/
 
 
