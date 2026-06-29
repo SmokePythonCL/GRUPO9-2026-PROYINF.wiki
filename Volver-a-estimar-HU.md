@@ -31,7 +31,7 @@ El cambio en las estimaciones refleja una comprensión mucho más madura de la c
 
 - **Sugerencia de monto óptimo (7 -> 3):** La estimación disminuyó porque hemos logrado centralizar la lógica de cálculo en servicios reutilizables, reduciendo la incertidumbre técnica inicial.
 
-- **Lectura de documentos (OCR) y validación de datos (7 -> 21):** El esfuerzo aumentó significativamente debido a la complejidad no prevista de integrar APIs de terceros para OCR y la necesidad de implementar validaciones estrictas para garantizar la integridad de los datos financieros.
+- **Lectura de documentos (OCR) y validación de datos (7 -> 21):** El esfuerzo disminuyó significativamente debido a la complejidad no prevista de integrar APIs de terceros para OCR y la necesidad de implementar validaciones estrictas para garantizar la integridad de los datos financieros.
 
 - **Validación de identidad con biometría facial (10 -> 89):** Esta tarea fue re-estimada al valor máximo de nuestra escala debido al alto riesgo técnico y la complejidad de cumplimiento (compliance) asociada al tratamiento de datos biométricos. Reconocemos que esta tarea es un "epic" que requiere una investigación profunda y una implementación robusta que supera con creces lo que inicialmente percibimos como un "10" en una escala simple.
 
