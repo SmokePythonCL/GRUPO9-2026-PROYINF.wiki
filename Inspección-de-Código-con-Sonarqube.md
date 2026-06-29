@@ -24,13 +24,15 @@ Para esto utilizamos SonarCloud en nuestro repositorio **público**. La cual es 
 
 ### **Ejecución de la inspección**
 
-Se instala sonarcloud dentro del repositorio y se procede a la documentación
+Se instala sonarcloud dentro del repositorio y se procede a la documentación.
 
 Responsable: Kran
 
 Tiempo empleado: 1 minuto
 
 ### **Evidencia de inspección**
+
+Ejecución de inspección
 
 Responsable: Kran
 
