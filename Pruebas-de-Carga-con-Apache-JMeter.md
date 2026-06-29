@@ -10,7 +10,7 @@ Puntos de pauta:
 
 * Plan de pruebas de performance (carga) con Jmeter, Diseño de plan de pruebas de performance (carga), con un mínimo de 3 pruebas diseñadas y la ejecución de una, 10%
 
-* Presentación de Response Time, Presentación de gráfico para ilustrar el logro/no logro de resultado esperado, en carpeta "loadtests/", 4%
+* Presentación de Response Time, Presentación de gráfico para ilustrar el logro/no logro de resultado esperado, en carpeta "Proyecto/loadtests/", 4%
 
 * Explicación de resultado esperado de pruebas de performance, Explicación de razonamientos de por qué se alcanza o no el resultado esperado, 8%
 
