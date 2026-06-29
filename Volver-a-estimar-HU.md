@@ -25,7 +25,7 @@ La actividad fue realizada a través de la plataforma [Firepoker](https://firepo
 
 **Tiempo empleado:** 5 min
 
-### **Justificación**
+### **Justificación HUs No Implementadas**
 
 El cambio en las estimaciones refleja una comprensión mucho más madura de la complejidad técnica real del proyecto tras avanzar con las primeras etapas de desarrollo.
 
@@ -35,6 +35,12 @@ El cambio en las estimaciones refleja una comprensión mucho más madura de la c
 
 - **Validación de identidad con biometría facial (10 -> 89):** Esta tarea en ambas ocasiones de votación obtuvo el mayor valor posible de dificultad en su respectiva escala. Esto pues el trabajar y tratar datos biométricos implica un alto riesgo técnico y complejidad de cumplimiento (compliance). Cabe mencionar que, aunque en el Hito 2 hayamos votado teniendo casi nada de conocimiento respecto a esta tarea, hasta el día de hoy tampoco hemos investigado mucho más que revisar algunos repositorios de Github y leer alguna información por ahí sobre el tema, por lo que puede ser que con más información, este valor en la escala baje, pero actualmente nuestra opinión es que es una tarea bastante compleja, y por tanto, lejana.
 
+### **Justificación HUs Implementadas**
+- **Historial de préstamos ya otorgados (1/10):** Efectivamente, nuestra estimación fue que la tarea iba a ser sencilla y no requerir mucha información que no conozcamos para llevarla a cabo, y fue el caso.
+
+- **Seguimiento de solicitud (3/10):** Esta historia de usuario la estimamos como sencilla pero no algo que se pudiera hacer en una sola sesión de trabajo, y es por eso que no le pusimos un 1/10. Finalmente, resultó ser sencilla, pero requirió menos horas de trabajo de las que tal vez inicialmente imaginamos: habría sido más exacto evaluar la tarea con un 2/10 es escala de dificultad. No requirió mayores conocimientos ni tenía mucha complejidad técnica, solo necesitaba más tiempo que, tal vez, una tarea con complejidad 1/10.
+
+
 **Responsable:**  Alejandro, Martina, Matias, Kran, Vicente
 
-**Tiempo empleado:** 10 min
+**Tiempo empleado:** 15 min
