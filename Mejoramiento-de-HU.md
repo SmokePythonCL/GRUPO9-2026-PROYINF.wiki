@@ -33,7 +33,7 @@ Se procedió a la refactorización siguiendo las recomendaciones:
 
 - **Problema:** Formulario `label` sin asociación a control.
 
-- **Solución:** Se añadió el atributo `htmlFor` en el `label` y su correspondiente `id` en el input (ver image_91f939.png).
+- **Solución:** Se añadió el atributo `htmlFor` en el `label` y su correspondiente `id` en el input.
 
 - **Commit:** [2f20679](https://github.com/SmokePythonCL/GRUPO9-2026-PROYINF/commit/2f20679434d948af30f99f77e5e53a13e84a9b54).
 
