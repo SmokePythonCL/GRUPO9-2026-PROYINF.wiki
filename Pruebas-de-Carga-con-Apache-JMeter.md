@@ -46,10 +46,12 @@ Tiempo empleado: ~30 minutos
 
 ### **Presentación de Response Time**
 
-Los gráficos resultantes de la prueba se encuentran en `Proyecto/loadtests/`. Aquí uno representativo. Se puede ver que cada una de las request se realizó sin problema, y no hubo ningún error.
+Los gráficos resultantes de la prueba se encuentran en `Proyecto/loadtests/gráficos/`. Aquí uno representativo. Se puede ver que cada una de las request se realizó sin problema, y no hubo ningún error.
 
 <img width="1533" height="645" alt="grafico-1" src="https://github.com/user-attachments/assets/ec057f2e-bdfc-40f5-a439-b5a4a4166eb3" />
 
+
+Podemos encontrar información más detallada de la prueba en `Proyecto/loadtests/detalle`.
 
 Responsable: Alejandro, Martina, Matías
 
