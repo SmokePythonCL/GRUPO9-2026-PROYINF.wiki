@@ -15,7 +15,7 @@ Las historias de usuario definitivas se estimaron de manera colaborativa utiliza
 > **Resultados de la Estimación en Firepoker:**
 > ![Resultados Planning Poker](https://github.com/user-attachments/assets/5611ecfd-6102-46af-b686-6057c9497a12)
 
-### 📏 Escalas de Medición Utilizadas
+### 📏 Escala de Medición Utilizada
 
 Se utilizó una escala secuencial del 1 a 10.
 
