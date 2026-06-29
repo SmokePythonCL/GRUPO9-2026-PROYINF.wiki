@@ -29,11 +29,11 @@ La actividad fue realizada a través de la plataforma [Firepoker](https://firepo
 
 El cambio en las estimaciones refleja una comprensión mucho más madura de la complejidad técnica real del proyecto tras avanzar con las primeras etapas de desarrollo.
 
-- **Sugerencia de monto óptimo (7 -> 3):** La estimación disminuyó porque hemos logrado centralizar la lógica de cálculo en servicios reutilizables, reduciendo la incertidumbre técnica inicial.
+- **Sugerencia de monto óptimo (7 -> 3):** La estimación disminuyó porque hemos logrado centralizar la lógica de cálculo en servicios reutilizables, reduciendo la incertidumbre técnica inicial. Resultó no ser tan complejo como se podía ver desde fuera.
 
-- **Lectura de documentos (OCR) y validación de datos (7 -> 21):** El esfuerzo disminuyó significativamente debido a la complejidad no prevista de integrar APIs de terceros para OCR y la necesidad de implementar validaciones estrictas para garantizar la integridad de los datos financieros.
+- **Lectura de documentos (OCR) y validación de datos (7 -> 21):** El esfuerzo disminuyó significativamente. Esta historia de usuario no la realizamos pero sí investigamos al respecto, consultando información por internet, así como repositorios con tecnologías que trabajaban con OCR y la conclusión fue que la parte que más nos preocupaba, que era programar un software que leyera documentos, era algo que ya existía; una "rueda que ya se había inventado", por lo que nuestra apreciación general terminó en que si bien había que aprender a usar alguna de estas tecnologías, esto no es para nada tan complicado como desarrollar ese software.
 
-- **Validación de identidad con biometría facial (10 -> 89):** Esta tarea fue re-estimada al valor máximo de nuestra escala debido al alto riesgo técnico y la complejidad de cumplimiento (compliance) asociada al tratamiento de datos biométricos. Reconocemos que esta tarea es un "epic" que requiere una investigación profunda y una implementación robusta que supera con creces lo que inicialmente percibimos como un "10" en una escala simple.
+- **Validación de identidad con biometría facial (10 -> 89):** Esta tarea en ambas ocasiones de votación obtuvo el mayor valor posible de dificultad en su respectiva escala. Esto pues el trabajar y tratar datos biométricos implica un alto riesgo técnico y complejidad de cumplimiento (compliance). Cabe mencionar que, aunque en el Hito 2 hayamos votado teniendo casi nada de conocimiento respecto a esta tarea, hasta el día de hoy tampoco hemos investigado mucho más que revisar algunos repositorios de Github y leer alguna información por ahí sobre el tema, por lo que puede ser que con más información, este valor en la escala baje, pero actualmente nuestra opinión es que es una tarea bastante compleja, y por tanto, lejana.
 
 **Responsable:**  Alejandro, Martina, Matias, Kran, Vicente
 
