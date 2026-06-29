@@ -43,7 +43,11 @@ Tiempo empleado: 1 hora
 
 ### **Resultados de re-inspección**
 
-Tras aplicar los commits mencionados, se realizó una nueva ejecución en SonarCloud. La plataforma confirma la resolución de los issues críticos seleccionados, validando que el código cumple ahora con los estándares de mantenibilidad y fiabilidad.
+Tras aplicar las correcciones documentadas en los commits 2f20679 y 0dcee1b, se ejecutó nuevamente el análisis en SonarCloud. La plataforma confirma la resolución de los issues críticos, lo que resultó en un estado positivo de nuestra puerta de calidad:
+
+<img width="1142" height="587" alt="image" src="https://github.com/user-attachments/assets/a302e583-9248-48a7-a119-4d2ca1bb3ff9" />
+
+Como se observa, el sistema cumple satisfactoriamente con el Quality Gate establecido, validando que las medidas correctivas fueron efectivas y que el código resultante mantiene un estándar de calidad saludable.
 
 Responsable: Kran
 
