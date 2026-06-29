@@ -1,4 +1,4 @@
-¿Qué es `SonarQube`? Es una herramienta de análisis estático de software, por ende permite la "revisión automatizada del código fuente sin necesidad de ejecutarlo".
+**¿Qué es `SonarQube`?** Es una herramienta de análisis estático de software, por ende permite la "revisión automatizada del código fuente sin necesidad de ejecutarlo".
 
 Los objetivos de esta inspección serán: Detectar defectos, vulnerabilidades y malas prácticas de forma temprana.
 
@@ -22,7 +22,7 @@ Para esto utilizamos SonarCloud en nuestro repositorio **público**. La cual es 
 ---
 
 
-### **Ejecución de la inspección**
+## **Ejecución de la inspección**
 
 Se configuró el proyecto en SonarCloud para realizar el análisis estático automatizado.
 
@@ -33,7 +33,7 @@ Se configuró el proyecto en SonarCloud para realizar el análisis estático aut
 
 **Tiempo empleado:** 1 minuto
 
-### **Evidencia de inspección**
+## **Evidencia de inspección**
 
 Se identificaron diversos _code smells_ y _vulnerabilidades_. Como evidencia, adjuntamos capturas de pantalla de los dos _quality issues_ seleccionados para corrección:
 
@@ -58,7 +58,7 @@ Evidencias almacenadas en el repositorio bajo el commit [312c6c0](https://github
 
 **Tiempo empleado:** 30 min
 
-### **Recomendaciones para la mejora de código**
+## **Recomendaciones para la mejora de código**
 
 
 Tras el análisis estático, la plataforma destaca áreas clave para fortalecer la fiabilidad y mantenibilidad del sistema a largo plazo. Abordar estas recomendaciones es fundamental para evitar la degradación del código y asegurar que la plataforma sea escalable y fácil de mantener para futuros integrantes del equipo.
