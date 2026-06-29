@@ -21,7 +21,7 @@ Puntos de Pauta
 
 Se procedió a la refactorización siguiendo las recomendaciones:
 
-1. ´beneficios/page.js´ (Mantenibilidad)
+1. beneficios/page.js´ (Mantenibilidad)
 
 - **Problema:** Funciones anidadas con más de 4 niveles de profundidad.
 
