@@ -17,7 +17,7 @@ Pagina utilizada: https://firepoker.app/#/
 
 **Responsable:** Alejandro, Martina, Matias, Kran, Vicente
 
-**Tiempo empleado:** ~X horas
+**Tiempo empleado:** 5 min
 
 ### **Justificación**
 
