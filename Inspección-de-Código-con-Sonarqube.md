@@ -37,9 +37,10 @@ Se configuró el proyecto en SonarCloud para realizar el análisis estático aut
 
 Se identificaron diversos _code smells_ y _vulnerabilidades_. Como evidencia, adjuntamos capturas de pantalla de los dos _quality issues_ seleccionados para corrección:
 
-1. Refactorización de funciones anidadas: 
+1. Refactorización de funciones anidadas: [Quality Issue 1](https://github.com/SmokePythonCL/GRUPO9-2026-PROYINF/blob/main/Proyecto/inspections/Quality%20Issue%201.png)
 
-2. Asociación de etiquetas a controles:
+
+2. Asociación de etiquetas a controles: [Quality Issue 2](https://github.com/SmokePythonCL/GRUPO9-2026-PROYINF/blob/main/Proyecto/inspections/Quality%20Issue%202.png)
 
 **Plan de mejora**
 
