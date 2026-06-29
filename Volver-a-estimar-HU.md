@@ -37,4 +37,4 @@ El cambio en las estimaciones refleja una comprensión mucho más madura de la c
 
 **Responsable:**  Alejandro, Martina, Matias, Kran, Vicente
 
-**Tiempo empleado:** ~X horas
+**Tiempo empleado:** 10 min
