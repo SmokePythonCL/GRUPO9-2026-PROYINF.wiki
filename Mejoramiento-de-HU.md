@@ -17,7 +17,7 @@ Puntos de Pauta
 ---
 
 
-### **Correción de quality issues**
+## **Correción de quality issues**
 
 Se procedió a la refactorización siguiendo las recomendaciones:
 
@@ -41,7 +41,7 @@ Se procedió a la refactorización siguiendo las recomendaciones:
 
 **Tiempo empleado:** 1 hora
 
-### **Resultados de re-inspección**
+## **Resultados de re-inspección**
 
 Tras aplicar las correcciones documentadas en los commits [2f20679](https://github.com/SmokePythonCL/GRUPO9-2026-PROYINF/commit/2f20679434d948af30f99f77e5e53a13e84a9b54) y [0dcee1b](https://github.com/SmokePythonCL/GRUPO9-2026-PROYINF/commit/0dcee1bb03d83464a8ededc8b6022cfc6c6d58e9), se ejecutó nuevamente el análisis en SonarCloud. La plataforma confirma la resolución de los issues críticos, lo que resultó en un estado positivo de nuestra puerta de calidad:
 
