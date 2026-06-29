@@ -21,13 +21,13 @@ Puntos de Pauta
 
 Se procedió a la refactorización siguiendo las recomendaciones:
 
-1. beneficios/page.js´ (Mantenibilidad)
+1. `beneficios/page.js` (Mantenibilidad)
 
 - **Problema:** Funciones anidadas con más de 4 niveles de profundidad.
 
-- **Solución:** Se extrajo la lógica de ´loadScript´ fuera de la función principal para reducir la complejidad ciclomática.
+- **Solución:** Se extrajo la lógica de `loadScript` fuera de la función principal para reducir la complejidad ciclomática.
 
-- **Commit:** 2f20679.
+- **Commit:** [2f20679]().
 
 2. ´ajustes/page.jsx´ (Fiabilidad)
 
