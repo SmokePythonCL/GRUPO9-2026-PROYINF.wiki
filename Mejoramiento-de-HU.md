@@ -19,12 +19,32 @@ Puntos de Pauta
 
 ### **Correción de quality issues**
 
-Responsable: [Nombre del integrante]
+Se procedió a la refactorización siguiendo las recomendaciones:
 
-Tiempo empleado: ~X horas
+1. ´beneficios/page.js´ (Mantenibilidad)
+
+- **Problema:** Funciones anidadas con más de 4 niveles de profundidad.
+
+- **Solución:** Se extrajo la lógica de ´loadScript´ fuera de la función principal para reducir la complejidad ciclomática.
+
+- **Commit:** 2f20679.
+
+2. ´ajustes/page.jsx´ (Fiabilidad)
+
+- **Problema:** Formulario ´label´ sin asociación a control.
+
+- **Solución:** Se añadió el atributo ´htmlFor´ en el ´label´ y su correspondiente ´id´ en el input (ver image_91f939.png).
+
+- **Commit:** 0dcee1b.
+
+Responsable: Kran
+
+Tiempo empleado: 1 hora
 
 ### **Resultados de re-inspección**
 
-Responsable: [Nombre del integrante]
+Tras aplicar los commits mencionados, se realizó una nueva ejecución en SonarCloud. La plataforma confirma la resolución de los issues críticos seleccionados, validando que el código cumple ahora con los estándares de mantenibilidad y fiabilidad.
 
-Tiempo empleado: ~X horas
+Responsable: Kran
+
+Tiempo empleado: 20 min
