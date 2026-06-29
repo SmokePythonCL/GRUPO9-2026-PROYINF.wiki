@@ -21,6 +21,7 @@ Puntos de pauta:
 
 Responsable: Alejrandro, Martina, Matias
 
+
 Tiempo empleado: ~X horas
 
 
