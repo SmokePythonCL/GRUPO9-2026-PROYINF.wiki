@@ -34,15 +34,9 @@ Tiempo empleado: 1 minuto
 
 Ejecución de inspección
 
+**Plan de mejora**
+
 Responsable: Kran
-
-Tiempo empleado: ~X horas
-
-
-
-### **Plan de mejora**
-
-Responsable: [Nombre del integrante]
 
 Tiempo empleado: ~X horas
 
