@@ -36,11 +36,13 @@ Ejecución de inspección
 
 **Plan de mejora**
 
+**Versionamiento de inspección inicial**
+
 Responsable: Kran
 
 Tiempo empleado: ~X horas
 
-### **Versionamiento de inspección inicial**
+### **Recomendaciones para la mejora de código**
 
 Responsable: [Nombre del integrante]
 
