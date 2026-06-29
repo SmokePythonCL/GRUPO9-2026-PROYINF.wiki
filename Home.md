@@ -70,6 +70,6 @@ Puntos de pauta:
 
 
 ---
-**Responsable de estructura de documentación hito 5:** Vicente
+**Responsable de estructura y gestión de documentación hito 5:** Vicente
 
 **Tiempo empleado:** 4 horas
