@@ -27,19 +27,19 @@ Se procedió a la refactorización siguiendo las recomendaciones:
 
 - **Solución:** Se extrajo la lógica de `loadScript` fuera de la función principal para reducir la complejidad ciclomática.
 
-- **Commit:** [2f20679]().
+- **Commit:** [2f20679](https://github.com/SmokePythonCL/GRUPO9-2026-PROYINF/commit/2f20679434d948af30f99f77e5e53a13e84a9b54).
 
-2. ´ajustes/page.jsx´ (Fiabilidad)
+2. `ajustes/page.jsx` (Fiabilidad)
 
-- **Problema:** Formulario ´label´ sin asociación a control.
+- **Problema:** Formulario `label` sin asociación a control.
 
-- **Solución:** Se añadió el atributo ´htmlFor´ en el ´label´ y su correspondiente ´id´ en el input (ver image_91f939.png).
+- **Solución:** Se añadió el atributo `htmlFor` en el `label` y su correspondiente `id` en el input (ver image_91f939.png).
 
-- **Commit:** 0dcee1b.
+- **Commit:** [2f20679](https://github.com/SmokePythonCL/GRUPO9-2026-PROYINF/commit/2f20679434d948af30f99f77e5e53a13e84a9b54).
 
-Responsable: Kran
+**Responsable:** Kran
 
-Tiempo empleado: 1 hora
+**Tiempo empleado:** 1 hora
 
 ### **Resultados de re-inspección**
 
@@ -49,6 +49,6 @@ Tras aplicar las correcciones documentadas en los commits [2f20679](https://gith
 
 Como se observa, el sistema cumple satisfactoriamente con el Quality Gate establecido, validando que las medidas correctivas fueron efectivas y que el código resultante mantiene un estándar de calidad saludable.
 
-Responsable: Kran
+**Responsable:** Kran
 
-Tiempo empleado: 20 min
+**Tiempo empleado:** 20 min
